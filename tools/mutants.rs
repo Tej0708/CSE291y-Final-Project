@@ -6,6 +6,16 @@ type Patch = (&'static str, &'static str, &'static str);
 type Mutant = (&'static str, &'static str, &'static str, &'static [Patch]);
 
 // (name, category, source file key, patches)
+//
+// Name prefixes route a mutant to harnesses via TARGETS in run_mutants.py.
+// Category is the predicted outcome, checked by the run:
+//   l2         caught by the literal Flux spec checks
+//   l3         needs the exact-behavior checks
+//   h2         same return value; only internal state differs
+//   panic      crashes, so both testers catch it
+//   underflow  the TickTock paper's underflow bug class
+//   equiv      no observable behavior change (control)
+//   blind      predicted to evade every check (documents a blind spot)
 const MUTANTS: &[Mutant] = &[
     ("M1-ogte-lte", "equiv", "allocator", &[(
         "",
@@ -71,6 +81,96 @@ const MUTANTS: &[Mutant] = &[
         "fn update_regions",
         "if region_size > available_size || region_size == 0 {",
         "if region_size >= available_size || region_size == 0 {",
+    )]),
+    // ---- next_available_ipc_idx ----
+    ("MNI1-return-next-slot", "l3", "allocator", &[(
+        "",
+        "return Some(i);",
+        "return Some(i + 1);",
+    )]),
+    ("MNI2-return-set-slot", "l3", "allocator", &[(
+        "",
+        "if !region.is_set() {",
+        "if region.is_set() {",
+    )]),
+    // Region 2 (flash) is always set by the constructor, so the scan skips it.
+    ("MNI3-scan-from-flash", "equiv", "allocator", &[(
+        "",
+        "let mut i = FLASH_REGION_NUMBER + 1;",
+        "let mut i = FLASH_REGION_NUMBER;",
+    )]),
+    // ---- allocate_ipc_region ----
+    ("MIPC1-drop-region-install", "h2", "allocator", &[(
+        "",
+        "        self.regions.set(region_idx, region);\n",
+        "",
+    )]),
+    ("MIPC2-size-off-by-one", "l3", "allocator", &[(
+        "",
+        "R::create_exact_region(region_idx, start, size, permissions)",
+        "R::create_exact_region(region_idx, start, size + 1, permissions)",
+    )]),
+    // The invariant forbids IPC regions overlapping process memory via
+    // R::overlaps, which is always false for MpuRegionDefault, and the runtime
+    // checks don't test overlap.
+    ("MIPC3-drop-app-overlap-check", "blind", "allocator", &[(
+        "",
+        "        if buf_start < memory_start.as_usize() + memory_size && memory_start.as_usize() < buf_end {\n            return Err(());\n        }\n",
+        "",
+    )]),
+    // ---- get_app_breaks (runs inside the verified constructor) ----
+    ("MGAB1-kernel-break-plus-one", "l3", "allocator", &[(
+        "",
+        "let kernel_break = block_end - initial_kernel_memory_size;",
+        "let kernel_break = block_end - initial_kernel_memory_size + 1;",
+    )]),
+    ("MGAB2-hwm-at-app-break", "l3", "allocator", &[(
+        "",
+        "let high_water_mark = memory_start;",
+        "let high_water_mark = FluxPtrU8::from(app_break);",
+    )]),
+    // ---- closest_power_of_two{,_usize} ----
+    // Without the last shift the result can be a non-power of two that still
+    // satisfies the literal bounds (e.g. 2^16 + 1 -> 2^17 - 1).
+    ("MCP1-drop-shift-16", "l3", "math", &[(
+        "fn closest_power_of_two(mut num: u32)",
+        "num |= num >> 16;",
+        "",
+    )]),
+    ("MCP2-usize-drop-increment", "l2", "math", &[(
+        "fn closest_power_of_two_usize",
+        "num += 1;",
+        "",
+    )]),
+    // ---- log_base_two{,_u64} ----
+    ("MLOG1-off-by-one", "l2", "math", &[(
+        "fn log_base_two(num: u32)",
+        "31 - num.leading_zeros()",
+        "32 - num.leading_zeros()",
+    )]),
+    // For num == 1 both branches return 0.
+    ("MLOG2-u64-zero-guard-le1", "equiv", "math", &[(
+        "fn log_base_two_u64",
+        "if num == 0 {",
+        "if num <= 1 {",
+    )]),
+    // ---- RingBuffer ----
+    ("MRB1-dequeue-no-advance", "l2", "ring_buffer", &[(
+        "fn dequeue(&mut self)",
+        "self.head = (self.head + 1) % self.ring.len();",
+        "",
+    )]),
+    ("MRB2-push-full-no-evict", "l2", "ring_buffer", &[(
+        "fn push(&mut self",
+        "self.head = (self.head + 1) % self.ring.len();",
+        "",
+    )]),
+    // When the buffer is full and wrapped, len equals ring_len, which
+    // violates the literal `len < ring_len` bound.
+    ("MRB3-len-wrap-off-by-one", "l2", "ring_buffer", &[(
+        "",
+        "(self.ring.len() - self.head) + self.tail",
+        "(self.ring.len() - self.head) + self.tail + 1",
     )]),
 ];
 

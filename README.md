@@ -199,8 +199,9 @@ Run these from this repository, after step 4. Each driver writes JSON to `$SPEC_
 | Experiment | Command | Typical duration |
 |---|---|---|
 | False-positive control: every pair on unmodified code | `python3 tools/run_mutants.py --only original --seeds 3 --budget 30 --jobs 8` | ~5 min |
-| Hand-written mutants, spec vs plain | `python3 tools/run_mutants.py --budget 30 --seeds 5 --jobs 8` | ~25 min |
+| Hand-written mutants, spec vs plain | `python3 tools/run_mutants.py --budget 30 --seeds 5 --jobs 8` | ~40 min |
 | Oracle-level comparison (spec arm only) | `python3 tools/run_mutants.py --only M1,M2,M3,M4,M5,M6,M7,M8,M9 --arms spec --levels 1,2,3 --budget 15 --seeds 3` | ~10 min |
+| Hand-written mutants for the newer targets only | `python3 tools/run_mutants.py --only MNI,MIPC,MGAB,MCP,MLOG,MRB --budget 30 --seeds 5 --jobs 10` | ~15 min |
 | Blind mutation set (cargo-mutants) | `python3 tools/run_cargo_mutants.py --budget 10 --seeds 2 --jobs 8` | hours |
 | Coverage, spec vs plain | `python3 tools/coverage_compare.py --cov-budget 30` (after a fresh build, see below) | ~10 min |
 
