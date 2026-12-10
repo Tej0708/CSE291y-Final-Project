@@ -7,7 +7,7 @@ use kernel::fuzz_shim::{self, Snapshot};
 use libfuzzer_sys::fuzz_target;
 use ticktock_spec_fuzz::{check, check_invariants, gen_allocator, interesting_or_arbitrary, small, U32MAX};
 
-/// SpecView: the ghost refinement fields of AppBreaks made runtime-observable.
+/// SpecView exposes the ghost refinement fields of AppBreaks at runtime.
 struct SpecView {
     memory_start: usize, memory_size: usize, app_break: usize,
     high_water_mark: usize, kernel_break: usize, flash_start: usize, flash_size: usize,
@@ -46,9 +46,9 @@ let size = small(&mut u);
     let _ = &before;
 
     // INVARIANTS (L1) — generated from the AppBreaks/AppMemoryAllocator
-    // invariant attributes (see census: refinement-decl rows)
+    // invariant attributes (see the census refinement-decl rows)
     check_invariants(&alloc);
-    // ENSURES (L2) — generated: failure outcome leaves state unchanged
+    // L2 ensures (generated) failure leaves state unchanged
     if matches!(out, None) {
         check!(2, before.state_equal(&alloc), "failure outcome but state changed (ensures self: Self)");
     }

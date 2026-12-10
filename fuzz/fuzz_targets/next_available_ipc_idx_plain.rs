@@ -1,4 +1,4 @@
-//! Plain baseline for `next_available_ipc_idx`: identical decoding, no oracle.
+//! Plain baseline for `next_available_ipc_idx` with identical decoding and no oracle.
 #![no_main]
 
 use arbitrary::Unstructured;

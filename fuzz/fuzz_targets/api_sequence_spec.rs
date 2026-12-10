@@ -6,7 +6,7 @@ use libfuzzer_sys::fuzz_target;
 use ticktock_spec_fuzz::{check, check_invariants, gen_allocator, interesting_or_arbitrary, small};
 
 fn decode_in_span(u: &mut Unstructured<'_>, alloc: &kernel::fuzz_shim::TestAllocator) -> (usize, usize) {
-    // 50%: a buffer inside [memory_start, app_break); 50%: arbitrary u32 pair.
+    // Half the time a buffer inside [memory_start, app_break), otherwise an arbitrary u32 pair.
     let ms = alloc.breaks.memory_start.as_usize();
     let ab = alloc.breaks.app_break.as_usize();
     if bool::arbitrary(u).unwrap_or(false) && ab > ms {
@@ -148,7 +148,7 @@ fuzz_target!(|data: &[u8]| {
                 check_invariants(&alloc);
                 match out {
                     Ok(region) => {
-                        // SEMANTIC (L3): the returned region mirrors the request
+                        // L3 check that the returned region mirrors the request
                         // (MpuRegionDefault::create_exact_region is exact).
                         check!(3, region.start_address().as_usize() == s && region.size() == sz,
                             "ipc Ok: region {:#x}+{:#x} != requested {s:#x}+{sz:#x}",

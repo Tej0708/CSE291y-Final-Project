@@ -10,7 +10,7 @@ fn make_allocator() -> TestAllocator {
 }
 
 /// Lower app_break through the verified `update_app_memory` so the target's
-/// Some path is reachable (see report: implicit precondition app_break < kernel_break).
+/// Some path is reachable (see the report on the implicit precondition app_break < kernel_break).
 fn with_grant_space(alloc: &mut TestAllocator, grant: usize) {
     let kb = alloc.breaks.kernel_break.as_usize();
     let ms = alloc.breaks.memory_start.as_usize();
@@ -27,11 +27,11 @@ fn l2_spec_holds_for_non_power_of_two_align() {
             with_grant_space(&mut a, 0x4000);
             let before = Snapshot::take(&a);
             let out = fuzz_shim::a_allocate_in_grant_region_internal(&mut a, size, align);
-            // L1: invariants must always hold
+            // L1 invariants must always hold
             fuzz_shim::check_allocator_invariants(&a).expect("invariants broken");
             match out {
                 Some(p) => {
-                    // L2: p < memory_end && post kernel_break >= app_break
+                    // L2 ensures p < memory_end && post kernel_break >= app_break
                     let mem_end = before.breaks.memory_start.as_usize() + before.breaks.memory_size;
                     assert!(p < mem_end, "align={align} size={size}: p {p:#x} >= memory_end");
                     let b = &a.breaks;

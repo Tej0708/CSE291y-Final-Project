@@ -1,4 +1,4 @@
-//! Plain baseline for `closest_power_of_two{,_usize}`: identical decoding, no oracle.
+//! Plain baseline for `closest_power_of_two{,_usize}` with identical decoding and no oracle.
 #![no_main]
 
 use arbitrary::Unstructured;

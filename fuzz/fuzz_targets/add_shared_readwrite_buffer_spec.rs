@@ -25,12 +25,12 @@ fuzz_target!(|data: &[u8]| {
 
     let out = fuzz_shim::a_add_shared_readwrite_buffer(&mut alloc, start, size);
 
-    // INVARIANTS (L1): `ensures self: Self`
+    // L1 invariants, from `ensures self: Self`
     check_invariants(&alloc);
 
     match out {
         Ok(()) => {
-            // SEMANTIC (L3): gate in_app_ram_memory(start, end) held, so
+            // L3 check. The in_app_ram_memory(start, end) gate held, so
             // end <= app_break and the watermark must absorb buf_end.
             let b = &alloc.breaks;
             let in_ram = end >= start
@@ -49,8 +49,8 @@ fuzz_target!(|data: &[u8]| {
                     "Ok: watermark decreased"
                 );
             } else {
-                // Ok via no flash branch in this function: only ram path exists,
-                // so Ok with !in_ram is itself unexpected.
+                // This function has no flash branch, only a RAM path, so Ok
+                // with !in_ram is itself unexpected.
                 check!(3, false, "Ok(()) but buffer not in app ram memory");
             }
         }

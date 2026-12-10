@@ -46,7 +46,7 @@ let start = interesting_or_arbitrary(&mut u) as u32 as usize;
 
     // L1 Invariants — generated from the AppBreaks/AppMemoryAllocator
     check_invariants(&alloc);
-    // L2 — generated: failure outcome leaves state unchanged
+    // L2 (generated) failure leaves state unchanged
     if matches!(out, Err(_)) {
         check!(2, before.state_equal(&alloc), "failure outcome but state changed (ensures self: Self)");
     }

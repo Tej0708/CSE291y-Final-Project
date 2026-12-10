@@ -1,4 +1,4 @@
-//! Plain baseline for `get_app_breaks`: identical decoding, no oracle.
+//! Plain baseline for `get_app_breaks` with identical decoding and no oracle.
 #![no_main]
 
 use arbitrary::Unstructured;

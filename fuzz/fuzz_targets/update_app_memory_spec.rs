@@ -10,7 +10,7 @@ fuzz_target!(|data: &[u8]| {
     let Some(mut alloc) = gen_allocator(&mut u) else {
         return;
     };
-    // State evolution (see add_shared_readwrite_buffer_spec): raise the
+    // State evolution (see add_shared_readwrite_buffer_spec). Raise the
     // watermark first so lower-app-break requests are in-context.
     let ms0 = alloc.breaks.memory_start.as_usize();
     let ab0 = alloc.breaks.app_break.as_usize();
@@ -28,12 +28,12 @@ fuzz_target!(|data: &[u8]| {
 
     let out = fuzz_shim::a_update_app_memory(&mut alloc, new_app_break);
 
-    // INVARIANTS (L1): catches the underflow bug class
+    // L1 invariants catch the underflow bug class
     check_invariants(&alloc);
 
     match out {
         Ok(old) => {
-            // ENSURES (L2): post-state valid (L1 above) + returned value is a
+            // L2 ensures the post-state is valid (L1 above) and the returned value is a
             // real pointer value
             let b = &alloc.breaks;
             // SEMANTIC (L3)
@@ -60,7 +60,7 @@ fuzz_target!(|data: &[u8]| {
             check!(3, !RegionDescriptor::is_set(&r1), "Ok: region 1 set (split not supported)");
         }
         Err(_e) => {
-            // ENSURES (L2): error leaves the allocator untouched
+            // L2 ensures an error leaves the allocator untouched
             check!(
                 2,
                 before.state_equal(&alloc),

@@ -68,7 +68,7 @@ pub fn gen_allocator(u: &mut Unstructured<'_>) -> Option<TestAllocator> {
     fuzz_shim::gen_allocator(id, us, usz, mins, apps, ksz, fs, fsz).ok()
 }
 
-/// Oracle level selection. Default: all levels (L3).
+/// Oracle level selection. Defaults to all levels (L3).
 pub fn oracle_level() -> u8 {
     static LEVEL: std::sync::OnceLock<u8> = std::sync::OnceLock::new();
     *LEVEL.get_or_init(|| {

@@ -1,4 +1,4 @@
-//! Plain baseline for `RingBuffer`: identical decoding and calls, no oracle.
+//! Plain baseline for `RingBuffer` with identical decoding and calls and no oracle.
 #![no_main]
 
 use arbitrary::Unstructured;

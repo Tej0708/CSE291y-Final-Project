@@ -1,5 +1,5 @@
-//! E4: plain baseline for the MpuRegionDefault trait-method harness —
-//! identical decoding and calls, no oracles.
+//! Plain baseline for the MpuRegionDefault trait-method harness (E4) with
+//! identical decoding and calls and no oracles.
 #![no_main]
 
 use arbitrary::Unstructured;

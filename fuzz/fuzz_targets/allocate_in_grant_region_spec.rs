@@ -34,9 +34,9 @@ fuzz_target!(|data: &[u8]| {
 
     match out {
         Some(p) => {
-            // ENSURES (L2): p < memory_start + memory_size
+            // L2 ensures p < memory_start + memory_size
             check!(2, p < mem_end, "Some(p)={p:#x} >= memory_end={mem_end:#x}");
-            // ENSURES (L2): post kernel_break >= post app_break
+            // L2 ensures post kernel_break >= post app_break
             let b = &alloc.breaks;
             check!(
                 2,
@@ -68,7 +68,7 @@ fuzz_target!(|data: &[u8]| {
             );
         }
         None => {
-            // ENSURES (L2): !opt => bc == old_bc
+            // L2 ensures !opt => bc == old_bc
             check!(
                 2,
                 before.state_equal(&alloc),

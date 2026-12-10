@@ -1,4 +1,4 @@
-//! Plain baseline for `in_app_ram_memory`: identical decoding, no oracle.
+//! Plain baseline for `in_app_ram_memory` with identical decoding and no oracle.
 #![no_main]
 
 use arbitrary::Unstructured;

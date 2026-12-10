@@ -18,10 +18,10 @@ fuzz_target!(|data: &[u8]| {
 
     match out {
         Some(idx) => {
-            // ENSURES (L2): refinement 2 < idx < 8
+            // L2 ensures the refinement 2 < idx < 8
             check!(2, idx > 2 && idx < 8, "idx {idx} outside spec range (2, 8)");
             if idx < 8 {
-                // SEMANTIC (L3): idx is unset and is the first unset slot from 3
+                // L3 check that idx is unset and is the first unset slot from 3
                 check!(3, !before.regions[idx].0, "returned idx {idx} but region is already set");
                 for j in 3..idx {
                     check!(3, before.regions[j].0, "idx {idx} not first-unset: region {j} is also unset");
@@ -29,7 +29,7 @@ fuzz_target!(|data: &[u8]| {
             }
         }
         None => {
-            // SEMANTIC (L3): None only when all IPC slots (3..8) are set
+            // L3 check that None means all IPC slots (3..8) are set
             for j in 3..8 {
                 check!(3, before.regions[j].0, "None returned but region {j} is unset");
             }

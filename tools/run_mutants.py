@@ -148,7 +148,7 @@ def main():
         run_matrix.clear()
 
     try:
-        # Build-then-run per configuration: binaries are only valid until the
+        # Build then run per configuration. Binaries are only valid until the
         # next source change, so runs must complete before the next build.
         if do_original:
             for k, txt in baselines.items():

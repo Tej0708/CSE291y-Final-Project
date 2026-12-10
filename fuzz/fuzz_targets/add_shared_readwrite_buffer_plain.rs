@@ -1,4 +1,4 @@
-//! Plain baseline for `add_shared_readwrite_buffer`: identical decoding, no oracle.
+//! Plain baseline for `add_shared_readwrite_buffer` with identical decoding and no oracle.
 #![no_main]
 
 use arbitrary::Unstructured;

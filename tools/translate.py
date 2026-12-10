@@ -2,7 +2,7 @@
 import csv, json, os, re, sys
 from pathlib import Path
 
-# targets: census item -> (rust shim call, arg decode, ret-kind, needs-prelude)
+# targets map census item -> (rust shim call, arg decode, ret-kind, needs-prelude)
 TARGETS = {
     "in_app_ram_memory": dict(
         ret="bool", prelude=False,
@@ -69,7 +69,7 @@ def oracle_for(item, sig):
     lines, auto, todo = [], 0, 0
     P = lambda s: lines.append(s)
     P("    // INVARIANTS (L1) — generated from the AppBreaks/AppMemoryAllocator")
-    P("    // invariant attributes (see census: refinement-decl rows)")
+    P("    // invariant attributes (see the census refinement-decl rows)")
     P("    check_invariants(&alloc);")
     auto += 1
     parsed = parse_sig(sig)
@@ -81,7 +81,7 @@ def oracle_for(item, sig):
         auto += 1
     else:
         if parsed["ret_kind"] in ("result", "option"):
-            P("    // ENSURES (L2) — generated: failure outcome leaves state unchanged")
+            P("    // L2 ensures (generated) failure leaves state unchanged")
             cond = "Err(_)" if parsed["ret_kind"] == "result" else "None"
             P(f"    if matches!(out, {cond}) {{")
             P('        check!(2, before.state_equal(&alloc), "failure outcome but state changed (ensures self: Self)");')
@@ -147,7 +147,7 @@ use kernel::fuzz_shim::{{self, Snapshot}};
 use libfuzzer_sys::fuzz_target;
 use ticktock_spec_fuzz::{{check, check_invariants, gen_allocator, interesting_or_arbitrary, small, U32MAX}};
 
-/// SpecView: the ghost refinement fields of AppBreaks made runtime-observable.
+/// SpecView exposes the ghost refinement fields of AppBreaks at runtime.
 struct SpecView {{
     memory_start: usize, memory_size: usize, app_break: usize,
     high_water_mark: usize, kernel_break: usize, flash_start: usize, flash_size: usize,
@@ -197,7 +197,7 @@ def main():
             args=cfg["args"], call=cfg["call"],
             oracle="\n".join(oracle),
         )
-        # self-import fix: Snapshot used only in some targets — keep, harmless
+        # Snapshot is used only in some targets, but the import is harmless
         fname = f"{item}_gen.rs"
         (outdir / fname).write_text(src)
         metrics["targets"][item] = {"auto_lines": n_auto, "todo_sites": n_todo, "file": fname}

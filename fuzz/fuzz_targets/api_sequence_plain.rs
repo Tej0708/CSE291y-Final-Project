@@ -1,5 +1,5 @@
-//! E5: plain baseline for the API-sequence harness — identical op/arg
-//! decoding and call sequence, no oracles.
+//! Plain baseline for the API-sequence harness (E5) with identical op/arg
+//! decoding and call sequence and no oracles.
 #![no_main]
 
 use arbitrary::{Arbitrary, Unstructured};

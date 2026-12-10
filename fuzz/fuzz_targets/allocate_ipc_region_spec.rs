@@ -36,7 +36,7 @@ fuzz_target!(|data: &[u8]| {
     match out {
         Ok(_) => {
             let after = Snapshot::take(&alloc);
-            // SEMANTIC (L3): exactly one previously-unset IPC slot (3..8) is now
+            // L3 check that exactly one previously-unset IPC slot (3..8) is now
             // set, and it holds the requested start/size.
             let mut newly_set = 0;
             for i in 3..8 {
@@ -53,7 +53,7 @@ fuzz_target!(|data: &[u8]| {
             check!(3, before.breaks_equal(&alloc), "Ok but breaks changed (IPC alloc must not move breaks)");
         }
         Err(_) => {
-            // ENSURES (L2): failure leaves the whole allocator state unchanged
+            // L2 ensures failure leaves the whole allocator state unchanged
             check!(2, before.state_equal(&alloc), "Err but allocator state changed");
         }
     }

@@ -19,7 +19,7 @@ TARGET_BINS = {
     "get_app_breaks": ("get_app_breaks_spec", "get_app_breaks_plain"),
 }
 
-# diff-header function name -> relevant targets (None = skip: unreachable)
+# diff-header function name -> relevant targets (None means unreachable, so skip)
 FN_TARGETS = {
     "flash_start": ["update_app_memory", "allocate_in_grant_region"],
     "flash_end": ["update_app_memory", "allocate_in_grant_region"],
@@ -79,7 +79,7 @@ def run_one(bin_name, budget, seed, outdir):
     try:
         r = subprocess.run(cmd, capture_output=True, text=True, timeout=budget + 120, env=ENV)
     except subprocess.TimeoutExpired:
-        # slow unit / wedged target: a hang is a finding too
+        # slow unit or wedged target, and a hang is a finding too
         return {"bin": bin_name, "seed": seed, "detected": True, "detail": "TIMEOUT (hang)"}
     detail = ""
     if r.returncode != 0:

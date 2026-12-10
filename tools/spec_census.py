@@ -109,13 +109,13 @@ def main():
             attrs = parse_attrs(text)
             for kind, body, line, endidx in attrs:
                 item, itype = fn_name_after(text, endidx)
-                # find enclosing impl region type: crude check — search backwards for "impl RegionDescriptor for"
+                # find the enclosing impl region type by searching backwards for "impl RegionDescriptor for"
                 before = text[:endidx]
                 impl_match = None
                 for m in re.finditer(r"impl\s+RegionDescriptor\s+for\s+(\w+)", before):
                     impl_match = m.group(1)
                 in_impl = impl_match is not None and before.count("}") >= 0
-                # crude: is the item inside that impl block? check braces nesting is complex; use heuristic:
+                # crude check for whether the item is inside that impl block, using a heuristic since brace nesting is complex.
                 # impl region must start before and the item appears before the next "pub trait" after it
                 is_impl = False
                 if impl_match and impl_match not in ("MpuRegionDefault",):
@@ -130,9 +130,9 @@ def main():
                 })
 
     # ---- manual review overrides (second pass, 2026-10-25) ----
-    # key: (file, line, item) -> (class, reason, note)
+    # key (file, line, item) -> (class, reason, note)
     OVERRIDES = {
-        # trait-MPU methods on `impl MPU for ()`: no-op hardware boundary
+        # trait-MPU methods on `impl MPU for ()` are a no-op hardware boundary
         ("kernel/src/platform/mpu.rs", 618, "enable_app_mpu"): (PARTIAL, "TRUSTED-IMPL", "no-op on impl MPU for (); spec has no observable postcondition"),
         ("kernel/src/platform/mpu.rs", 623, "disable_app_mpu"): (PARTIAL, "TRUSTED-IMPL", "no-op on impl MPU for (); spec has no observable postcondition"),
         # requires real process buffers / kernel state to construct
@@ -151,7 +151,7 @@ def main():
             cls, reason, note = OVERRIDES[k]
             r["class"], r["reason"] = cls, reason
             r["tags"] = (r["tags"] + " | reviewed: " + note)[:300]
-        # lemma specs: also mark the 5 trait-decl lemmas (mpu.rs <320) as untranslatable
+        # also mark the 5 trait-decl lemma specs (mpu.rs <320) as untranslatable
         if "lemma" in r["item"] and r["class"] != "untranslatable":
             r["class"], r["reason"] = UNTRANS, "TRUSTED-IMPL"
             r["tags"] = (r["tags"] + " | reviewed: proof lemma, empty runtime body")[:300]

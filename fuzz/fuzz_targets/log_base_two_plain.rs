@@ -1,4 +1,4 @@
-//! Plain baseline for `log_base_two{,_u64}`: identical decoding, no oracle.
+//! Plain baseline for `log_base_two{,_u64}` with identical decoding and no oracle.
 #![no_main]
 
 use arbitrary::Unstructured;

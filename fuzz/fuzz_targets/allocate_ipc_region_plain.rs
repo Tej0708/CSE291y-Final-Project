@@ -1,4 +1,4 @@
-//! Plain baseline for `allocate_ipc_region`: identical decoding, no oracle.
+//! Plain baseline for `allocate_ipc_region` with identical decoding and no oracle.
 #![no_main]
 
 use arbitrary::Unstructured;

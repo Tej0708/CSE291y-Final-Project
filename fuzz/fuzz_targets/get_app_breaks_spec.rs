@@ -25,11 +25,11 @@ fuzz_target!(|data: &[u8]| {
     let hwm = b.high_water_mark.as_usize();
     let kb = b.kernel_break.as_usize();
 
-    // ENSURES (L2): flash fields are passed through unchanged.
+    // L2 ensures flash fields are passed through unchanged.
     check!(2, b.flash_start.as_usize() == fs, "flash_start {:#x} != input {fs:#x}", b.flash_start.as_usize());
     check!(2, b.flash_size == fsz, "flash_size {} != input {fsz}", b.flash_size);
 
-    // SEMANTIC (L3): break-layout postconditions of get_app_breaks.
+    // L3 break-layout postconditions of get_app_breaks.
     check!(3, hwm == ms, "high_water_mark {hwm:#x} != memory_start {ms:#x}");
     check!(3, ab == kb, "app_break {ab:#x} != kernel_break {kb:#x} (fresh alloc has zero grant space)");
     check!(3, (ms + msz) - kb == ksz,

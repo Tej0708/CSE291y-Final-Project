@@ -22,8 +22,8 @@ fuzz_target!(|data: &[u8]| {
     let size = small(&mut u);
     let perms = decode_perms(&mut u);
 
-    // --- default(rnum): spec `!is_set(r) && rnum(r) == rnum` ---
-    // (rnum is a ghost projection with no runtime getter: blind spot)
+    // --- default(rnum) with spec `!is_set(r) && rnum(r) == rnum` ---
+    // (rnum is a ghost projection with no runtime getter, so this is a blind spot)
     let d = <MpuRegionDefault as RegionDescriptor>::default(rn);
     check!(2, !RegionDescriptor::is_set(&d), "default(rn) must be unset");
 
@@ -38,7 +38,7 @@ fuzz_target!(|data: &[u8]| {
                 "create_exact_region: start != requested"
             );
             check!(2, RegionDescriptor::size(&r) == Some(size), "create_exact_region: size != requested");
-            // TODO(L3/blind): perms(r) == perms — no runtime getter (F5)
+            // TODO(L3/blind) perms(r) == perms has no runtime getter (F5)
         }
     }
 
@@ -62,12 +62,12 @@ fuzz_target!(|data: &[u8]| {
             );
             check!(2, RegionDescriptor::size(&pair.fst).unwrap_or(0) > 0, "allocate_regions: size(fst) == 0");
             check!(2, !RegionDescriptor::is_set(&pair.snd), "allocate_regions: snd set (must be default)");
-            // TODO(L3/blind): rnum(fst) == max-1, perms(fst) == perms (F5)
+            // TODO(L3/blind) rnum(fst) == max-1 and perms(fst) == perms (F5)
         }
     }
 
     // --- update_regions(region_start, avail, region_size, max, perms) ---
-    // ensures: start(fst) == region_start && size(fst) > 0 && snd unset
+    // Ensures start(fst) == region_start && size(fst) > 0 && snd unset
     let region_start = interesting_or_arbitrary(&mut u) as u32 as usize;
     if region_start + avail_size <= U32MAX {
         if let Some(pair) = <MpuRegionDefault as RegionDescriptor>::update_regions(

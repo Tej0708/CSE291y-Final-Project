@@ -1,4 +1,4 @@
-//! Plain baseline for `update_app_memory`: identical decoding, no oracle.
+//! Plain baseline for `update_app_memory` with identical decoding and no oracle.
 #![no_main]
 
 use arbitrary::Unstructured;

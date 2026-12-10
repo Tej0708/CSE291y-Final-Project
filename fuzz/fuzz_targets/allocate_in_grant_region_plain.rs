@@ -1,5 +1,5 @@
-//! Plain baseline for `allocate_in_grant_region_internal`: identical input
-//! decoding and call, but no spec oracle — only panics/UB (ASan) are crashes.
+//! Plain baseline for `allocate_in_grant_region_internal` with identical input
+//! decoding and call but no spec oracle, so only panics count as crashes.
 #![no_main]
 
 use arbitrary::Unstructured;
