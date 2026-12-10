@@ -3360,350 +3360,7 @@
   "status": "spec-only"
  },
  {
-  "idx": 54,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 0,
-  "bin": "api_sequence_spec",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 54,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 1,
-  "bin": "api_sequence_spec",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 54,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 0,
-  "bin": "api_sequence_plain",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 54,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 1,
-  "bin": "api_sequence_plain",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 54,
-  "fn": "next_available_ipc_idx",
-  "status": "survived"
- },
- {
-  "idx": 55,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 0,
-  "bin": "api_sequence_spec",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 55,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 1,
-  "bin": "api_sequence_spec",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 55,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 0,
-  "bin": "api_sequence_plain",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 55,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 1,
-  "bin": "api_sequence_plain",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 55,
-  "fn": "next_available_ipc_idx",
-  "status": "survived"
- },
- {
-  "idx": 56,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 0,
-  "bin": "api_sequence_spec",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 56,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 1,
-  "bin": "api_sequence_spec",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 56,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 0,
-  "bin": "api_sequence_plain",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 56,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 1,
-  "bin": "api_sequence_plain",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 56,
-  "fn": "next_available_ipc_idx",
-  "status": "survived"
- },
- {
-  "idx": 57,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 0,
-  "bin": "api_sequence_spec",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 57,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 1,
-  "bin": "api_sequence_spec",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 57,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 0,
-  "bin": "api_sequence_plain",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 57,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 1,
-  "bin": "api_sequence_plain",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 57,
-  "fn": "next_available_ipc_idx",
-  "status": "survived"
- },
- {
-  "idx": 58,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 0,
-  "bin": "api_sequence_spec",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 58,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 1,
-  "bin": "api_sequence_spec",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 58,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 0,
-  "bin": "api_sequence_plain",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 58,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 1,
-  "bin": "api_sequence_plain",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 58,
-  "fn": "next_available_ipc_idx",
-  "status": "survived"
- },
- {
-  "idx": 59,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 0,
-  "bin": "api_sequence_spec",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 59,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 1,
-  "bin": "api_sequence_spec",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 59,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 0,
-  "bin": "api_sequence_plain",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 59,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 1,
-  "bin": "api_sequence_plain",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 59,
-  "fn": "next_available_ipc_idx",
-  "status": "survived"
- },
- {
-  "idx": 60,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 0,
-  "bin": "api_sequence_spec",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 60,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 1,
-  "bin": "api_sequence_spec",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 60,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 0,
-  "bin": "api_sequence_plain",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 60,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 1,
-  "bin": "api_sequence_plain",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 60,
-  "fn": "next_available_ipc_idx",
-  "status": "survived"
- },
- {
-  "idx": 61,
+  "idx": 64,
   "fn": "next_available_ipc_idx",
   "status": "run",
   "target": "api_sequence",
@@ -3711,148 +3368,133 @@
   "seed": 0,
   "bin": "api_sequence_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/flux_support/src/flux_arr.rs:18:9: | ==205138== ERROR: libFuzzer: deadly signal"
- },
- {
-  "idx": 61,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 1,
-  "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/flux_support/src/flux_arr.rs:18:9: | ==205137== ERROR: libFuzzer: deadly signal"
- },
- {
-  "idx": 61,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 0,
-  "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/flux_support/src/flux_arr.rs:18:9: | ==205139== ERROR: libFuzzer: deadly signal"
- },
- {
-  "idx": 61,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 1,
-  "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/flux_support/src/flux_arr.rs:18:9: | ==205141== ERROR: libFuzzer: deadly signal"
- },
- {
-  "idx": 61,
-  "fn": "next_available_ipc_idx",
-  "status": "both"
- },
- {
-  "idx": 62,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 0,
-  "bin": "api_sequence_spec",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 62,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 1,
-  "bin": "api_sequence_spec",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 62,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 0,
-  "bin": "api_sequence_plain",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 62,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 1,
-  "bin": "api_sequence_plain",
-  "detected": false,
-  "detail": ""
- },
- {
-  "idx": 62,
-  "fn": "next_available_ipc_idx",
-  "status": "survived"
- },
- {
-  "idx": 63,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 0,
-  "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:303:13: | ==206267== ERROR: libFuzzer: deadly signal"
- },
- {
-  "idx": 63,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 1,
-  "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:303:13: | ==206265== ERROR: libFuzzer: deadly signal"
- },
- {
-  "idx": 63,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 0,
-  "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:303:13: | ==206264== ERROR: libFuzzer: deadly signal"
- },
- {
-  "idx": 63,
-  "fn": "next_available_ipc_idx",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 1,
-  "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:303:13: | ==206268== ERROR: libFuzzer: deadly signal"
- },
- {
-  "idx": 63,
-  "fn": "next_available_ipc_idx",
-  "status": "both"
+  "detail": "TIMEOUT (hang)"
  },
  {
   "idx": 64,
   "fn": "next_available_ipc_idx",
-  "status": "skipped-apply-failed"
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "api_sequence_spec",
+  "detected": true,
+  "detail": "TIMEOUT (hang)"
+ },
+ {
+  "idx": 64,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "api_sequence_plain",
+  "detected": true,
+  "detail": "TIMEOUT (hang)"
+ },
+ {
+  "idx": 64,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "api_sequence_plain",
+  "detected": true,
+  "detail": "TIMEOUT (hang)"
+ },
+ {
+  "idx": 64,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 64,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 64,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 64,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 64,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 64,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 64,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 64,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 64,
+  "fn": "next_available_ipc_idx",
+  "status": "both"
  },
  {
   "idx": 65,
@@ -3895,6 +3537,50 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 65,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 65,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 65,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 65,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
   "detected": false,
   "detail": ""
  },
@@ -3911,8 +3597,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 66,
@@ -3922,8 +3608,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 66,
@@ -3933,8 +3619,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 66,
@@ -3944,13 +3630,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 66,
   "fn": "any_overlaps",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 66,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 66,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 66,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 66,
+  "fn": "any_overlaps",
+  "status": "survived"
  },
  {
   "idx": 67,
@@ -3960,8 +3690,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 67,
@@ -3971,8 +3701,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 67,
@@ -3982,8 +3712,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 67,
@@ -3993,13 +3723,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 67,
   "fn": "any_overlaps",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 67,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 67,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 67,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 67,
+  "fn": "any_overlaps",
+  "status": "survived"
  },
  {
   "idx": 68,
@@ -4010,7 +3784,7 @@
   "seed": 0,
   "bin": "api_sequence_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:320:61: | ==214859== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:320:61: | ==3716923== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 68,
@@ -4021,7 +3795,7 @@
   "seed": 1,
   "bin": "api_sequence_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:320:61: | ==214862== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:320:61: | ==3716922== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 68,
@@ -4032,7 +3806,7 @@
   "seed": 0,
   "bin": "api_sequence_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:320:61: | ==214863== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:320:61: | ==3716921== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 68,
@@ -4043,7 +3817,51 @@
   "seed": 1,
   "bin": "api_sequence_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:320:61: | ==214864== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:320:61: | ==3716926== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 68,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:320:61: | ==3716931== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 68,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:320:61: | ==3716930== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 68,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:320:61: | ==3716929== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 68,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:320:61: | ==3716932== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 68,
@@ -4058,8 +3876,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 69,
@@ -4069,8 +3887,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 69,
@@ -4080,8 +3898,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 69,
@@ -4091,13 +3909,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 69,
   "fn": "any_overlaps",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 69,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 69,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 69,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 69,
+  "fn": "any_overlaps",
+  "status": "survived"
  },
  {
   "idx": 70,
@@ -4107,8 +3969,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 70,
@@ -4118,8 +3980,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 70,
@@ -4129,8 +3991,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 70,
@@ -4140,13 +4002,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 70,
   "fn": "any_overlaps",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 70,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 70,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 70,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 70,
+  "fn": "any_overlaps",
+  "status": "survived"
  },
  {
   "idx": 71,
@@ -4156,8 +4062,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 71,
@@ -4167,8 +4073,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 71,
@@ -4178,8 +4084,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 71,
@@ -4189,13 +4095,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 71,
   "fn": "any_overlaps",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 71,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 71,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 71,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 71,
+  "fn": "any_overlaps",
+  "status": "survived"
  },
  {
   "idx": 72,
@@ -4205,8 +4155,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 72,
@@ -4216,8 +4166,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 72,
@@ -4227,8 +4177,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 72,
@@ -4238,13 +4188,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 72,
   "fn": "any_overlaps",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 72,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 72,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 72,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 72,
+  "fn": "any_overlaps",
+  "status": "survived"
  },
  {
   "idx": 73,
@@ -4254,8 +4248,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 73,
@@ -4265,8 +4259,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 73,
@@ -4276,8 +4270,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 73,
@@ -4287,13 +4281,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 73,
   "fn": "any_overlaps",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 73,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 73,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 73,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 73,
+  "fn": "any_overlaps",
+  "status": "survived"
  },
  {
   "idx": 74,
@@ -4303,8 +4341,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 74,
@@ -4314,8 +4352,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 74,
@@ -4325,8 +4363,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 74,
@@ -4336,13 +4374,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 74,
   "fn": "any_overlaps",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 74,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 74,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 74,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 74,
+  "fn": "any_overlaps",
+  "status": "survived"
  },
  {
   "idx": 75,
@@ -4352,8 +4434,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 75,
@@ -4363,8 +4445,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 75,
@@ -4374,8 +4456,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 75,
@@ -4385,13 +4467,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 75,
   "fn": "any_overlaps",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 75,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 75,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 75,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 75,
+  "fn": "any_overlaps",
+  "status": "survived"
  },
  {
   "idx": 76,
@@ -4401,8 +4527,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 76,
@@ -4412,8 +4538,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 76,
@@ -4423,8 +4549,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 76,
@@ -4434,13 +4560,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 76,
   "fn": "any_overlaps",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 76,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 76,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 76,
+  "fn": "any_overlaps",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 76,
+  "fn": "any_overlaps",
+  "status": "survived"
  },
  {
   "idx": 77,
@@ -4483,6 +4653,50 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 77,
+  "fn": "overlaps_app_block",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 77,
+  "fn": "overlaps_app_block",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 77,
+  "fn": "overlaps_app_block",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 77,
+  "fn": "overlaps_app_block",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
   "detected": false,
   "detail": ""
  },
@@ -4499,8 +4713,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 78,
@@ -4510,8 +4724,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 78,
@@ -4521,8 +4735,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 78,
@@ -4532,64 +4746,152 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 78,
+  "fn": "overlaps_app_block",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 78,
+  "fn": "overlaps_app_block",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 78,
+  "fn": "overlaps_app_block",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 78,
+  "fn": "overlaps_app_block",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 78,
+  "fn": "overlaps_app_block",
+  "status": "survived"
+ },
+ {
+  "idx": 79,
+  "fn": "overlaps_app_block",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "api_sequence_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:339:23: | ==3727608== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 79,
+  "fn": "overlaps_app_block",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "api_sequence_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:339:23: | ==3727604== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 79,
+  "fn": "overlaps_app_block",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "api_sequence_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:339:23: | ==3727607== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 79,
+  "fn": "overlaps_app_block",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "api_sequence_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:339:23: | ==3727611== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 79,
+  "fn": "overlaps_app_block",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:339:23: | ==3727612== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 79,
+  "fn": "overlaps_app_block",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:339:23: | ==3727614== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 79,
+  "fn": "overlaps_app_block",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:339:23: | ==3727616== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 79,
+  "fn": "overlaps_app_block",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:339:23: | ==3727617== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 79,
   "fn": "overlaps_app_block",
   "status": "both"
  },
  {
-  "idx": 79,
-  "fn": "overlaps_app_block",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 0,
-  "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:339:23: | ==227109== ERROR: libFuzzer: deadly signal"
- },
- {
-  "idx": 79,
-  "fn": "overlaps_app_block",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "spec",
-  "seed": 1,
-  "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:339:23: | ==227112== ERROR: libFuzzer: deadly signal"
- },
- {
-  "idx": 79,
-  "fn": "overlaps_app_block",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 0,
-  "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:339:23: | ==227111== ERROR: libFuzzer: deadly signal"
- },
- {
-  "idx": 79,
-  "fn": "overlaps_app_block",
-  "status": "run",
-  "target": "api_sequence",
-  "arm": "plain",
-  "seed": 1,
-  "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:339:23: | ==227113== ERROR: libFuzzer: deadly signal"
- },
- {
-  "idx": 79,
-  "fn": "overlaps_app_block",
-  "status": "both"
- },
- {
   "idx": 80,
   "fn": "overlaps_app_block",
   "status": "run",
@@ -4597,8 +4899,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 80,
@@ -4608,8 +4910,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 80,
@@ -4619,8 +4921,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 80,
@@ -4630,13 +4932,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 80,
   "fn": "overlaps_app_block",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 80,
+  "fn": "overlaps_app_block",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 80,
+  "fn": "overlaps_app_block",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 80,
+  "fn": "overlaps_app_block",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 80,
+  "fn": "overlaps_app_block",
+  "status": "survived"
  },
  {
   "idx": 81,
@@ -4652,7 +4998,7 @@
   "seed": 0,
   "bin": "api_sequence_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:351:23: | ==228431== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:351:23: | ==3729713== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 82,
@@ -4663,7 +5009,7 @@
   "seed": 1,
   "bin": "api_sequence_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:351:23: | ==228432== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:351:23: | ==3729720== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 82,
@@ -4674,7 +5020,7 @@
   "seed": 0,
   "bin": "api_sequence_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:351:23: | ==228436== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:351:23: | ==3729715== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 82,
@@ -4685,7 +5031,51 @@
   "seed": 1,
   "bin": "api_sequence_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:351:23: | ==228435== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:351:23: | ==3729718== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 82,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:351:23: | ==3729724== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 82,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:351:23: | ==3729725== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 82,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:351:23: | ==3729722== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 82,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:351:23: | ==3729726== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 82,
@@ -4700,8 +5090,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 83,
@@ -4711,8 +5101,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 83,
@@ -4722,8 +5112,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 83,
@@ -4733,13 +5123,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 83,
   "fn": "allocate_ipc_region",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 83,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 83,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 83,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 83,
+  "fn": "allocate_ipc_region",
+  "status": "survived"
  },
  {
   "idx": 84,
@@ -4782,6 +5216,50 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 84,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 84,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 84,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 84,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
   "detected": false,
   "detail": ""
  },
@@ -4798,8 +5276,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 85,
@@ -4809,8 +5287,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 85,
@@ -4820,8 +5298,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 85,
@@ -4831,13 +5309,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 85,
   "fn": "allocate_ipc_region",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 85,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 85,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 85,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 85,
+  "fn": "allocate_ipc_region",
+  "status": "survived"
  },
  {
   "idx": 86,
@@ -4847,8 +5369,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 86,
@@ -4858,8 +5380,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 86,
@@ -4869,8 +5391,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 86,
@@ -4880,13 +5402,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 86,
   "fn": "allocate_ipc_region",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 86,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 86,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 86,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 86,
+  "fn": "allocate_ipc_region",
+  "status": "survived"
  },
  {
   "idx": 87,
@@ -4896,8 +5462,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 87,
@@ -4907,8 +5473,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 87,
@@ -4918,8 +5484,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 87,
@@ -4929,13 +5495,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 87,
   "fn": "allocate_ipc_region",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 87,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 87,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 87,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 87,
+  "fn": "allocate_ipc_region",
+  "status": "survived"
  },
  {
   "idx": 88,
@@ -4946,7 +5556,7 @@
   "seed": 0,
   "bin": "api_sequence_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:354:24: | ==239738== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:354:24: | ==3735529== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 88,
@@ -4957,7 +5567,7 @@
   "seed": 1,
   "bin": "api_sequence_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:354:24: | ==239741== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:354:24: | ==3735532== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 88,
@@ -4968,7 +5578,7 @@
   "seed": 0,
   "bin": "api_sequence_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:354:24: | ==239739== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:354:24: | ==3735534== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 88,
@@ -4979,7 +5589,51 @@
   "seed": 1,
   "bin": "api_sequence_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:354:24: | ==239742== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:354:24: | ==3735536== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 88,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:354:24: | ==3735541== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 88,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:354:24: | ==3735538== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 88,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:354:24: | ==3735542== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 88,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:354:24: | ==3735540== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 88,
@@ -4994,8 +5648,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 89,
@@ -5005,8 +5659,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 89,
@@ -5016,8 +5670,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 89,
@@ -5027,13 +5681,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 89,
   "fn": "allocate_ipc_region",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 89,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 89,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 89,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 89,
+  "fn": "allocate_ipc_region",
+  "status": "survived"
  },
  {
   "idx": 90,
@@ -5043,8 +5741,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 90,
@@ -5054,8 +5752,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 90,
@@ -5065,8 +5763,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 90,
@@ -5076,13 +5774,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 90,
   "fn": "allocate_ipc_region",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 90,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 90,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 90,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 90,
+  "fn": "allocate_ipc_region",
+  "status": "survived"
  },
  {
   "idx": 91,
@@ -5092,8 +5834,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 91,
@@ -5103,8 +5845,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 91,
@@ -5114,8 +5856,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 91,
@@ -5125,13 +5867,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 91,
   "fn": "allocate_ipc_region",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 91,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 91,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 91,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 91,
+  "fn": "allocate_ipc_region",
+  "status": "survived"
  },
  {
   "idx": 92,
@@ -5141,8 +5927,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 92,
@@ -5152,8 +5938,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 92,
@@ -5163,8 +5949,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 92,
@@ -5174,13 +5960,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 92,
   "fn": "allocate_ipc_region",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 92,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 92,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 92,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 92,
+  "fn": "allocate_ipc_region",
+  "status": "survived"
  },
  {
   "idx": 93,
@@ -5190,8 +6020,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 93,
@@ -5201,8 +6031,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 93,
@@ -5212,8 +6042,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 93,
@@ -5223,13 +6053,57 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 93,
   "fn": "allocate_ipc_region",
-  "status": "both"
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 93,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 93,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 93,
+  "fn": "allocate_ipc_region",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 93,
+  "fn": "allocate_ipc_region",
+  "status": "survived"
  },
  {
   "idx": 94,
@@ -5337,6 +6211,50 @@
  {
   "idx": 97,
   "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 97,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 97,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 97,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 97,
+  "fn": "get_app_breaks",
   "status": "survived"
  },
  {
@@ -5392,7 +6310,7 @@
   "seed": 0,
   "bin": "update_app_memory_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_spec.rs:28:27: | ==250038== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_spec.rs:28:27: | ==3747752== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 98,
@@ -5403,7 +6321,7 @@
   "seed": 1,
   "bin": "update_app_memory_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_spec.rs:28:27: | ==250042== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_spec.rs:28:27: | ==3747748== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 98,
@@ -5414,7 +6332,7 @@
   "seed": 0,
   "bin": "update_app_memory_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_plain.rs:19:27: | ==250044== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_plain.rs:19:27: | ==3747755== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 98,
@@ -5425,7 +6343,51 @@
   "seed": 1,
   "bin": "update_app_memory_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_plain.rs:19:27: | ==250045== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_plain.rs:19:27: | ==3747754== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 98,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 98,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 98,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 98,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 98,
@@ -5441,7 +6403,7 @@
   "seed": 0,
   "bin": "allocate_in_grant_region_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:490:25: | ==250614== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:490:25: | ==3748722== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 99,
@@ -5452,7 +6414,7 @@
   "seed": 1,
   "bin": "allocate_in_grant_region_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:490:25: | ==250615== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:490:25: | ==3748724== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 99,
@@ -5463,7 +6425,7 @@
   "seed": 0,
   "bin": "allocate_in_grant_region_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:490:25: | ==250619== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:490:25: | ==3748725== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 99,
@@ -5474,7 +6436,7 @@
   "seed": 1,
   "bin": "allocate_in_grant_region_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:490:25: | ==250623== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:490:25: | ==3748726== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 99,
@@ -5485,7 +6447,7 @@
   "seed": 0,
   "bin": "update_app_memory_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:490:25: | ==250620== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_spec.rs:28:44: | ==3748731== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 99,
@@ -5496,7 +6458,7 @@
   "seed": 1,
   "bin": "update_app_memory_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_spec.rs:28:44: | ==250622== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_spec.rs:28:44: | ==3748730== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 99,
@@ -5507,7 +6469,7 @@
   "seed": 0,
   "bin": "update_app_memory_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_plain.rs:19:44: | ==250625== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_plain.rs:19:44: | ==3748733== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 99,
@@ -5518,7 +6480,51 @@
   "seed": 1,
   "bin": "update_app_memory_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_plain.rs:19:44: | ==250626== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_plain.rs:19:44: | ==3748734== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 99,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant app_break >= high_water_mark"
+ },
+ {
+  "idx": 99,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant app_break >= high_water_mark"
+ },
+ {
+  "idx": 99,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:490:25: | ==3748744== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 99,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:490:25: | ==3748746== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 99,
@@ -5600,7 +6606,7 @@
   "seed": 0,
   "bin": "update_app_memory_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_plain.rs:19:27: | ==251198== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_plain.rs:19:27: | ==3749659== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 100,
@@ -5611,7 +6617,51 @@
   "seed": 1,
   "bin": "update_app_memory_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_plain.rs:19:27: | ==251199== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_plain.rs:19:27: | ==3749663== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 100,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant app_break <= kernel_break"
+ },
+ {
+  "idx": 100,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant app_break <= kernel_break"
+ },
+ {
+  "idx": 100,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 100,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 100,
@@ -5627,7 +6677,7 @@
   "seed": 0,
   "bin": "allocate_in_grant_region_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_spec.rs:41:8: | ==251774== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_spec.rs:41:8: | ==3750628== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 101,
@@ -5638,7 +6688,7 @@
   "seed": 1,
   "bin": "allocate_in_grant_region_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_spec.rs:41:8: | ==251773== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_spec.rs:41:8: | ==3750629== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 101,
@@ -5649,7 +6699,7 @@
   "seed": 0,
   "bin": "allocate_in_grant_region_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:493:32: | ==251777== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_plain.rs:19:8: | ==3750635== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 101,
@@ -5660,7 +6710,7 @@
   "seed": 1,
   "bin": "allocate_in_grant_region_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_plain.rs:19:8: | ==251778== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_plain.rs:19:8: | ==3750638== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 101,
@@ -5693,7 +6743,7 @@
   "seed": 0,
   "bin": "update_app_memory_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:493:32: | ==251783== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:493:32: | ==3750640== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 101,
@@ -5704,7 +6754,51 @@
   "seed": 1,
   "bin": "update_app_memory_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:493:32: | ==251784== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:493:32: | ==3750641== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 101,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant app_break <= kernel_break"
+ },
+ {
+  "idx": 101,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant app_break <= kernel_break"
+ },
+ {
+  "idx": 101,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:493:32: | ==3750652== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 101,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:493:32: | ==3750650== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 101,
@@ -5796,6 +6890,50 @@
   "arm": "plain",
   "seed": 1,
   "bin": "update_app_memory_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 102,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant app_break <= kernel_break"
+ },
+ {
+  "idx": 102,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant app_break <= kernel_break"
+ },
+ {
+  "idx": 102,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 102,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
   "detected": false,
   "detail": ""
  },
@@ -5813,7 +6951,7 @@
   "seed": 0,
   "bin": "allocate_in_grant_region_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_spec.rs:41:8: | ==252973== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_spec.rs:41:8: | ==3752599== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 103,
@@ -5824,7 +6962,7 @@
   "seed": 1,
   "bin": "allocate_in_grant_region_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_spec.rs:41:8: | ==252975== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_spec.rs:41:8: | ==3752591== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 103,
@@ -5835,7 +6973,7 @@
   "seed": 0,
   "bin": "allocate_in_grant_region_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_plain.rs:19:8: | ==252978== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_plain.rs:19:8: | ==3752592== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 103,
@@ -5846,7 +6984,7 @@
   "seed": 1,
   "bin": "allocate_in_grant_region_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_plain.rs:19:8: | ==252981== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_plain.rs:19:8: | ==3752598== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 103,
@@ -5879,7 +7017,7 @@
   "seed": 0,
   "bin": "update_app_memory_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:495:25: | ==252985== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:495:25: | ==3752601== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 103,
@@ -5890,7 +7028,51 @@
   "seed": 1,
   "bin": "update_app_memory_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:495:25: | ==252986== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:495:25: | ==3752602== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 103,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant app_break <= kernel_break"
+ },
+ {
+  "idx": 103,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant app_break <= kernel_break"
+ },
+ {
+  "idx": 103,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:495:25: | ==3752612== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 103,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:495:25: | ==3752613== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 103,
@@ -5982,6 +7164,50 @@
   "arm": "plain",
   "seed": 1,
   "bin": "update_app_memory_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 104,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant kernel_break <= memory_start + memory_size"
+ },
+ {
+  "idx": 104,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant app_break <= kernel_break"
+ },
+ {
+  "idx": 104,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 104,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
   "detected": false,
   "detail": ""
  },
@@ -6081,6 +7307,50 @@
  {
   "idx": 105,
   "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 105,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 105,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 105,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 105,
+  "fn": "get_app_breaks",
   "status": "survived"
  },
  {
@@ -6174,6 +7444,50 @@
  {
   "idx": 106,
   "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 106,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 106,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 106,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 106,
+  "fn": "get_app_breaks",
   "status": "survived"
  },
  {
@@ -6267,6 +7581,50 @@
  {
   "idx": 107,
   "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 107,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 107,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 107,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 107,
+  "fn": "get_app_breaks",
   "status": "survived"
  },
  {
@@ -6278,7 +7636,7 @@
   "seed": 0,
   "bin": "allocate_in_grant_region_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==255907== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==3758247== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 108,
@@ -6289,7 +7647,7 @@
   "seed": 1,
   "bin": "allocate_in_grant_region_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==255904== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==3758249== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 108,
@@ -6300,7 +7658,7 @@
   "seed": 0,
   "bin": "allocate_in_grant_region_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==255906== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==3758251== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 108,
@@ -6311,7 +7669,7 @@
   "seed": 1,
   "bin": "allocate_in_grant_region_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==255912== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==3758253== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 108,
@@ -6322,7 +7680,7 @@
   "seed": 0,
   "bin": "update_app_memory_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==255909== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==3758256== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 108,
@@ -6333,7 +7691,7 @@
   "seed": 1,
   "bin": "update_app_memory_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==255916== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==3758260== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 108,
@@ -6344,7 +7702,7 @@
   "seed": 0,
   "bin": "update_app_memory_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==255914== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==3758259== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 108,
@@ -6355,7 +7713,51 @@
   "seed": 1,
   "bin": "update_app_memory_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==255915== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==3758258== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 108,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==3758264== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 108,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==3758270== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 108,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==3758271== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 108,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:498:24: | ==3758272== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 108,
@@ -6453,6 +7855,50 @@
  {
   "idx": 109,
   "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 109,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 109,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 109,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 109,
+  "fn": "get_app_breaks",
   "status": "survived"
  },
  {
@@ -6464,7 +7910,7 @@
   "seed": 0,
   "bin": "allocate_in_grant_region_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_spec.rs:64:13: | SPEC VIOLATION [L2]: Some(p)=0x2f4f4 >= memory_end=0x2f4f4"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_spec.rs:64:13: | SPEC VIOLATION [L2]: Some(p)=0xaa >= memory_end=0xaa"
  },
  {
   "idx": 110,
@@ -6540,6 +7986,50 @@
   "arm": "plain",
   "seed": 1,
   "bin": "update_app_memory_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 110,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant kernel_break <= memory_start + memory_size"
+ },
+ {
+  "idx": 110,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant kernel_break <= memory_start + memory_size"
+ },
+ {
+  "idx": 110,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 110,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
   "detected": false,
   "detail": ""
  },
@@ -6557,7 +8047,7 @@
   "seed": 0,
   "bin": "allocate_in_grant_region_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_spec.rs:41:8: | ==257648== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_spec.rs:41:8: | ==3761334== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 111,
@@ -6568,7 +8058,7 @@
   "seed": 1,
   "bin": "allocate_in_grant_region_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_spec.rs:41:8: | ==257651== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_spec.rs:41:8: | ==3761333== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 111,
@@ -6579,7 +8069,7 @@
   "seed": 0,
   "bin": "allocate_in_grant_region_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_plain.rs:19:8: | ==257650== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_plain.rs:19:8: | ==3761331== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 111,
@@ -6590,7 +8080,7 @@
   "seed": 1,
   "bin": "allocate_in_grant_region_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_plain.rs:19:8: | ==257654== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_in_grant_region_plain.rs:19:8: | ==3761341== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 111,
@@ -6633,6 +8123,50 @@
   "arm": "plain",
   "seed": 1,
   "bin": "update_app_memory_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 111,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/get_app_breaks_spec.rs:48:5: | SPEC VIOLATION [L3]: app_break 0xac535b59 != kernel_break 0xac535b5a (fresh alloc has zero grant space)"
+ },
+ {
+  "idx": 111,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/get_app_breaks_spec.rs:48:5: | SPEC VIOLATION [L3]: app_break 0x48cd0af4 != kernel_break 0x48cd0af5 (fresh alloc has zero grant space)"
+ },
+ {
+  "idx": 111,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 111,
+  "fn": "get_app_breaks",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
   "detected": false,
   "detail": ""
  },
@@ -6737,6 +8271,50 @@
  {
   "idx": 113,
   "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 113,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 113,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 113,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 113,
+  "fn": "allocate_app_memory",
   "status": "survived"
  },
  {
@@ -6830,6 +8408,50 @@
  {
   "idx": 114,
   "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 114,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 114,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 114,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 114,
+  "fn": "allocate_app_memory",
   "status": "survived"
  },
  {
@@ -6923,6 +8545,50 @@
  {
   "idx": 115,
   "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 115,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 115,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 115,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 115,
+  "fn": "allocate_app_memory",
   "status": "survived"
  },
  {
@@ -6934,7 +8600,7 @@
   "seed": 0,
   "bin": "allocate_in_grant_region_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==260132== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==3765896== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 116,
@@ -6945,7 +8611,7 @@
   "seed": 1,
   "bin": "allocate_in_grant_region_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==260136== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==3765898== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 116,
@@ -6956,7 +8622,7 @@
   "seed": 0,
   "bin": "allocate_in_grant_region_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==260139== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==3765899== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 116,
@@ -6967,7 +8633,7 @@
   "seed": 1,
   "bin": "allocate_in_grant_region_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==260137== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==3765905== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 116,
@@ -6978,7 +8644,7 @@
   "seed": 0,
   "bin": "update_app_memory_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==260143== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==3765903== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 116,
@@ -6989,7 +8655,7 @@
   "seed": 1,
   "bin": "update_app_memory_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==260142== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==3765908== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 116,
@@ -7000,7 +8666,7 @@
   "seed": 0,
   "bin": "update_app_memory_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==260146== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==3765909== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 116,
@@ -7011,7 +8677,51 @@
   "seed": 1,
   "bin": "update_app_memory_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==260145== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==3765907== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 116,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==3765912== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 116,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==3765914== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 116,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==3765919== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 116,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:548:12: | ==3765920== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 116,
@@ -7109,6 +8819,50 @@
  {
   "idx": 117,
   "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 117,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 117,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 117,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 117,
+  "fn": "allocate_app_memory",
   "status": "survived"
  },
  {
@@ -7202,6 +8956,50 @@
  {
   "idx": 118,
   "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 118,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 118,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 118,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 118,
+  "fn": "allocate_app_memory",
   "status": "survived"
  },
  {
@@ -7295,6 +9093,50 @@
  {
   "idx": 119,
   "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 119,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 119,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 119,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 119,
+  "fn": "allocate_app_memory",
   "status": "survived"
  },
  {
@@ -7388,6 +9230,50 @@
  {
   "idx": 120,
   "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 120,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 120,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 120,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 120,
+  "fn": "allocate_app_memory",
   "status": "survived"
  },
  {
@@ -7399,7 +9285,7 @@
   "seed": 0,
   "bin": "allocate_in_grant_region_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==263053== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==3770977== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 121,
@@ -7410,7 +9296,7 @@
   "seed": 1,
   "bin": "allocate_in_grant_region_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==263054== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==3770976== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 121,
@@ -7421,7 +9307,7 @@
   "seed": 0,
   "bin": "allocate_in_grant_region_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==263057== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==3770978== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 121,
@@ -7432,7 +9318,7 @@
   "seed": 1,
   "bin": "allocate_in_grant_region_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==263064== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==3770986== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 121,
@@ -7443,7 +9329,7 @@
   "seed": 0,
   "bin": "update_app_memory_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==263063== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==3770987== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 121,
@@ -7454,7 +9340,7 @@
   "seed": 1,
   "bin": "update_app_memory_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==263059== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==3770984== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 121,
@@ -7465,7 +9351,7 @@
   "seed": 0,
   "bin": "update_app_memory_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==263061== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==3770983== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 121,
@@ -7476,7 +9362,51 @@
   "seed": 1,
   "bin": "update_app_memory_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==263065== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==3770988== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 121,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==3770997== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 121,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==3770999== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 121,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==3770998== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 121,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:582:25: | ==3771000== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 121,
@@ -7574,6 +9504,50 @@
  {
   "idx": 122,
   "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 122,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 122,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 122,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 122,
+  "fn": "allocate_app_memory",
   "status": "survived"
  },
  {
@@ -7667,6 +9641,50 @@
  {
   "idx": 123,
   "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 123,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 123,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 123,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 123,
+  "fn": "allocate_app_memory",
   "status": "survived"
  },
  {
@@ -7760,6 +9778,50 @@
  {
   "idx": 124,
   "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 124,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 124,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 124,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 124,
+  "fn": "allocate_app_memory",
   "status": "survived"
  },
  {
@@ -7853,6 +9915,50 @@
  {
   "idx": 125,
   "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 125,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 125,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 125,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 125,
+  "fn": "allocate_app_memory",
   "status": "survived"
  },
  {
@@ -7946,6 +10052,50 @@
  {
   "idx": 126,
   "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 126,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 126,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 126,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 126,
+  "fn": "allocate_app_memory",
   "status": "survived"
  },
  {
@@ -8039,6 +10189,50 @@
  {
   "idx": 127,
   "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 127,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 127,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 127,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 127,
+  "fn": "allocate_app_memory",
   "status": "survived"
  },
  {
@@ -8132,6 +10326,50 @@
  {
   "idx": 128,
   "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 128,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 128,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 128,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 128,
+  "fn": "allocate_app_memory",
   "status": "survived"
  },
  {
@@ -8219,6 +10457,50 @@
   "arm": "plain",
   "seed": 1,
   "bin": "update_app_memory_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 129,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 129,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "get_app_breaks_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 129,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "get_app_breaks_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 129,
+  "fn": "allocate_app_memory",
+  "status": "run",
+  "target": "get_app_breaks",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "get_app_breaks_plain",
   "detected": false,
   "detail": ""
  },
@@ -8284,8 +10566,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 131,
@@ -8295,8 +10577,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 131,
@@ -8306,8 +10588,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 131,
@@ -8317,13 +10599,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 131,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "survived"
  },
  {
   "idx": 132,
@@ -8377,8 +10659,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 132,
@@ -8388,8 +10670,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 132,
@@ -8399,8 +10681,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 132,
@@ -8410,13 +10692,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 132,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "survived"
  },
  {
   "idx": 133,
@@ -8470,8 +10752,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 133,
@@ -8481,8 +10763,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 133,
@@ -8492,8 +10774,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 133,
@@ -8503,13 +10785,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 133,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "survived"
  },
  {
   "idx": 134,
@@ -8564,7 +10846,7 @@
   "seed": 0,
   "bin": "api_sequence_spec",
   "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant app_break >= high_water_mark"
  },
  {
   "idx": 134,
@@ -8575,7 +10857,7 @@
   "seed": 1,
   "bin": "api_sequence_spec",
   "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant app_break >= high_water_mark"
  },
  {
   "idx": 134,
@@ -8585,8 +10867,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 134,
@@ -8596,13 +10878,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 134,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "spec-only"
  },
  {
   "idx": 135,
@@ -8656,8 +10938,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 135,
@@ -8667,8 +10949,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 135,
@@ -8678,8 +10960,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 135,
@@ -8689,13 +10971,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 135,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "survived"
  },
  {
   "idx": 136,
@@ -8749,8 +11031,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 136,
@@ -8760,8 +11042,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 136,
@@ -8771,8 +11053,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 136,
@@ -8782,13 +11064,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 136,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "survived"
  },
  {
   "idx": 137,
@@ -8842,8 +11124,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 137,
@@ -8853,8 +11135,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 137,
@@ -8864,8 +11146,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 137,
@@ -8875,13 +11157,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 137,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "survived"
  },
  {
   "idx": 138,
@@ -8935,8 +11217,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 138,
@@ -8946,8 +11228,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 138,
@@ -8957,8 +11239,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 138,
@@ -8968,13 +11250,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 138,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "survived"
  },
  {
   "idx": 139,
@@ -9028,8 +11310,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 139,
@@ -9039,8 +11321,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 139,
@@ -9050,8 +11332,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 139,
@@ -9061,13 +11343,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 139,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "survived"
  },
  {
   "idx": 140,
@@ -9133,7 +11415,7 @@
   "seed": 1,
   "bin": "api_sequence_spec",
   "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant app_break >= high_water_mark"
  },
  {
   "idx": 140,
@@ -9143,8 +11425,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 140,
@@ -9154,13 +11436,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 140,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "spec-only"
  },
  {
   "idx": 141,
@@ -9215,7 +11497,7 @@
   "seed": 0,
   "bin": "api_sequence_spec",
   "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant app_break >= high_water_mark"
  },
  {
   "idx": 141,
@@ -9226,7 +11508,7 @@
   "seed": 1,
   "bin": "api_sequence_spec",
   "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant app_break >= high_water_mark"
  },
  {
   "idx": 141,
@@ -9236,8 +11518,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 141,
@@ -9247,13 +11529,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 141,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "spec-only"
  },
  {
   "idx": 142,
@@ -9307,8 +11589,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 142,
@@ -9318,8 +11600,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 142,
@@ -9329,8 +11611,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 142,
@@ -9340,13 +11622,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 142,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "survived"
  },
  {
   "idx": 143,
@@ -9357,7 +11639,7 @@
   "seed": 0,
   "bin": "update_app_memory_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_spec.rs:52:13: | SPEC VIOLATION [L3]: Ok: app_break=0x3b01edee != requested new_app_break=0x3b000000"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_spec.rs:52:13: | SPEC VIOLATION [L3]: Ok: app_break=0x27771cc8 != requested new_app_break=0x277700c6"
  },
  {
   "idx": 143,
@@ -9422,8 +11704,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 143,
@@ -9433,13 +11715,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 143,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "spec-only"
  },
  {
   "idx": 144,
@@ -9450,7 +11732,7 @@
   "seed": 0,
   "bin": "update_app_memory_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_spec.rs:52:13: | SPEC VIOLATION [L3]: Ok: app_break=0x3 != requested new_app_break=0x2"
+  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant app_break >= high_water_mark"
  },
  {
   "idx": 144,
@@ -9515,8 +11797,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 144,
@@ -9526,13 +11808,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 144,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "spec-only"
  },
  {
   "idx": 145,
@@ -9586,8 +11868,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 145,
@@ -9597,8 +11879,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 145,
@@ -9608,8 +11890,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 145,
@@ -9619,13 +11901,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 145,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "survived"
  },
  {
   "idx": 146,
@@ -9701,8 +11983,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 146,
@@ -9712,13 +11994,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 146,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "spec-only"
  },
  {
   "idx": 147,
@@ -9729,7 +12011,7 @@
   "seed": 0,
   "bin": "update_app_memory_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:680:29: | ==297026== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:680:29: | ==3800895== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 147,
@@ -9740,7 +12022,7 @@
   "seed": 1,
   "bin": "update_app_memory_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:680:29: | ==297028== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:680:29: | ==3800893== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 147,
@@ -9751,7 +12033,7 @@
   "seed": 0,
   "bin": "update_app_memory_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:680:29: | ==297030== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:680:29: | ==3800892== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 147,
@@ -9762,7 +12044,7 @@
   "seed": 1,
   "bin": "update_app_memory_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:680:29: | ==297032== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:680:29: | ==3800899== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 147,
@@ -9773,7 +12055,7 @@
   "seed": 0,
   "bin": "api_sequence_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at src/lib.rs:121:9: | SPEC VIOLATION [L1] struct invariant: invariant app_break >= high_water_mark"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:680:29: | ==3800898== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 147,
@@ -9784,7 +12066,7 @@
   "seed": 1,
   "bin": "api_sequence_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:680:29: | ==297036== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:680:29: | ==3800900== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 147,
@@ -9795,7 +12077,7 @@
   "seed": 0,
   "bin": "api_sequence_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:680:29: | ==297038== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:680:29: | ==3800902== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 147,
@@ -9806,7 +12088,7 @@
   "seed": 1,
   "bin": "api_sequence_plain",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:680:29: | ==297037== ERROR: libFuzzer: deadly signal"
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:680:29: | ==3800903== ERROR: libFuzzer: deadly signal"
  },
  {
   "idx": 147,
@@ -9822,7 +12104,7 @@
   "seed": 0,
   "bin": "update_app_memory_spec",
   "detected": true,
-  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_spec.rs:52:13: | SPEC VIOLATION [L3]: Ok: app_break=0x7fffffff != requested new_app_break=0x80000000"
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/update_app_memory_spec.rs:52:13: | SPEC VIOLATION [L3]: Ok: app_break=0xdc6dfe != requested new_app_break=0xdc6dff"
  },
  {
   "idx": 148,
@@ -9887,8 +12169,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 148,
@@ -9898,13 +12180,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 148,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "spec-only"
  },
  {
   "idx": 149,
@@ -9958,8 +12240,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 149,
@@ -9969,8 +12251,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 149,
@@ -9980,8 +12262,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 149,
@@ -9991,13 +12273,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 149,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "survived"
  },
  {
   "idx": 150,
@@ -10051,8 +12333,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 150,
@@ -10062,8 +12344,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 150,
@@ -10073,8 +12355,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 150,
@@ -10084,13 +12366,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 150,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "survived"
  },
  {
   "idx": 151,
@@ -10144,8 +12426,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 151,
@@ -10155,8 +12437,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 151,
@@ -10166,8 +12448,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 151,
@@ -10177,13 +12459,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 151,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "survived"
  },
  {
   "idx": 152,
@@ -10259,8 +12541,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 152,
@@ -10270,13 +12552,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 152,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "spec-only"
  },
  {
   "idx": 153,
@@ -10352,8 +12634,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 153,
@@ -10363,13 +12645,13 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 153,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "spec-only"
  },
  {
   "idx": 154,
@@ -10423,8 +12705,8 @@
   "arm": "spec",
   "seed": 0,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 154,
@@ -10434,8 +12716,8 @@
   "arm": "spec",
   "seed": 1,
   "bin": "api_sequence_spec",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 154,
@@ -10445,8 +12727,8 @@
   "arm": "plain",
   "seed": 0,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 154,
@@ -10456,18 +12738,1388 @@
   "arm": "plain",
   "seed": 1,
   "bin": "api_sequence_plain",
-  "detected": true,
-  "detail": "TIMEOUT (hang)"
+  "detected": false,
+  "detail": ""
  },
  {
   "idx": 154,
   "fn": "update_app_memory",
-  "status": "both"
+  "status": "survived"
  },
  {
   "idx": 155,
   "fn": "configure_mpu",
   "status": "skipped-unreachable",
   "name": "lace AppMemoryAllocator<R>::configure_mpu -> MpuConfiguredCapability with Default::default()"
+ },
+ {
+  "idx": 54,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "api_sequence_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 54,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "api_sequence_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 54,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "api_sequence_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 54,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "api_sequence_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 54,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/next_available_ipc_idx_spec.rs:41:17: | SPEC VIOLATION [L3]: None returned but region 3 is unset"
+ },
+ {
+  "idx": 54,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/next_available_ipc_idx_spec.rs:41:17: | SPEC VIOLATION [L3]: None returned but region 3 is unset"
+ },
+ {
+  "idx": 54,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 54,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 54,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 54,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 54,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 54,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 54,
+  "fn": "next_available_ipc_idx",
+  "status": "spec-only"
+ },
+ {
+  "idx": 55,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "api_sequence_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 55,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "api_sequence_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 55,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "api_sequence_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 55,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "api_sequence_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 55,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/next_available_ipc_idx_spec.rs:29:13: | SPEC VIOLATION [L2]: idx 0 outside spec range (2, 8)"
+ },
+ {
+  "idx": 55,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/next_available_ipc_idx_spec.rs:29:13: | SPEC VIOLATION [L2]: idx 0 outside spec range (2, 8)"
+ },
+ {
+  "idx": 55,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 55,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 55,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_ipc_region_spec.rs:62:13: | SPEC VIOLATION [L3]: Ok but 0 IPC regions newly set (expected exactly 1)"
+ },
+ {
+  "idx": 55,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_ipc_region_spec.rs:62:13: | SPEC VIOLATION [L3]: Ok but 0 IPC regions newly set (expected exactly 1)"
+ },
+ {
+  "idx": 55,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 55,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 55,
+  "fn": "next_available_ipc_idx",
+  "status": "spec-only"
+ },
+ {
+  "idx": 56,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "api_sequence_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 56,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "api_sequence_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 56,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "api_sequence_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 56,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "api_sequence_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 56,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/next_available_ipc_idx_spec.rs:29:13: | SPEC VIOLATION [L2]: idx 1 outside spec range (2, 8)"
+ },
+ {
+  "idx": 56,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/next_available_ipc_idx_spec.rs:29:13: | SPEC VIOLATION [L2]: idx 1 outside spec range (2, 8)"
+ },
+ {
+  "idx": 56,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 56,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 56,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_ipc_region_spec.rs:62:13: | SPEC VIOLATION [L3]: Ok but 0 IPC regions newly set (expected exactly 1)"
+ },
+ {
+  "idx": 56,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_ipc_region_spec.rs:62:13: | SPEC VIOLATION [L3]: Ok but 0 IPC regions newly set (expected exactly 1)"
+ },
+ {
+  "idx": 56,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 56,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 56,
+  "fn": "next_available_ipc_idx",
+  "status": "spec-only"
+ },
+ {
+  "idx": 57,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "api_sequence_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 57,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "api_sequence_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 57,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "api_sequence_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 57,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "api_sequence_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 57,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/next_available_ipc_idx_spec.rs:29:13: | SPEC VIOLATION [L2]: idx 1 outside spec range (2, 8)"
+ },
+ {
+  "idx": 57,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/next_available_ipc_idx_spec.rs:29:13: | SPEC VIOLATION [L2]: idx 1 outside spec range (2, 8)"
+ },
+ {
+  "idx": 57,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 57,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 57,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_ipc_region_spec.rs:62:13: | SPEC VIOLATION [L3]: Ok but 0 IPC regions newly set (expected exactly 1)"
+ },
+ {
+  "idx": 57,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/allocate_ipc_region_spec.rs:62:13: | SPEC VIOLATION [L3]: Ok but 0 IPC regions newly set (expected exactly 1)"
+ },
+ {
+  "idx": 57,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 57,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 57,
+  "fn": "next_available_ipc_idx",
+  "status": "spec-only"
+ },
+ {
+  "idx": 58,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "api_sequence_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 58,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "api_sequence_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 58,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "api_sequence_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 58,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "api_sequence_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 58,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 58,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 58,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 58,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 58,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 58,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 58,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 58,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 58,
+  "fn": "next_available_ipc_idx",
+  "status": "survived"
+ },
+ {
+  "idx": 59,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "api_sequence_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 59,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "api_sequence_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 59,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "api_sequence_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 59,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "api_sequence_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 59,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/next_available_ipc_idx_spec.rs:41:17: | SPEC VIOLATION [L3]: None returned but region 3 is unset"
+ },
+ {
+  "idx": 59,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/next_available_ipc_idx_spec.rs:41:17: | SPEC VIOLATION [L3]: None returned but region 3 is unset"
+ },
+ {
+  "idx": 59,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 59,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 59,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 59,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 59,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 59,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 59,
+  "fn": "next_available_ipc_idx",
+  "status": "spec-only"
+ },
+ {
+  "idx": 60,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "api_sequence_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 60,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "api_sequence_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 60,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "api_sequence_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 60,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "api_sequence_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 60,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/next_available_ipc_idx_spec.rs:41:17: | SPEC VIOLATION [L3]: None returned but region 3 is unset"
+ },
+ {
+  "idx": 60,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/next_available_ipc_idx_spec.rs:41:17: | SPEC VIOLATION [L3]: None returned but region 3 is unset"
+ },
+ {
+  "idx": 60,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 60,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 60,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 60,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 60,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 60,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 60,
+  "fn": "next_available_ipc_idx",
+  "status": "spec-only"
+ },
+ {
+  "idx": 61,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "api_sequence_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/flux_support/src/flux_arr.rs:18:9: | ==306548== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 61,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "api_sequence_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/flux_support/src/flux_arr.rs:18:9: | ==306549== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 61,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "api_sequence_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/flux_support/src/flux_arr.rs:18:9: | ==306553== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 61,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "api_sequence_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/flux_support/src/flux_arr.rs:18:9: | ==306552== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 61,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 61,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 61,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 61,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 61,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 61,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 61,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 61,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 61,
+  "fn": "next_available_ipc_idx",
+  "status": "both"
+ },
+ {
+  "idx": 62,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "api_sequence_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 62,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "api_sequence_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 62,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "api_sequence_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 62,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "api_sequence_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 62,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/next_available_ipc_idx_spec.rs:41:17: | SPEC VIOLATION [L3]: None returned but region 3 is unset"
+ },
+ {
+  "idx": 62,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at fuzz_targets/next_available_ipc_idx_spec.rs:41:17: | SPEC VIOLATION [L3]: None returned but region 3 is unset"
+ },
+ {
+  "idx": 62,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 62,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 62,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 62,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 62,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 62,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 62,
+  "fn": "next_available_ipc_idx",
+  "status": "spec-only"
+ },
+ {
+  "idx": 63,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "api_sequence_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:303:13: | ==309365== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 63,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "api_sequence_spec",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:303:13: | ==309368== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 63,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "api_sequence_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:303:13: | ==309373== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 63,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "api_sequence",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "api_sequence_plain",
+  "detected": true,
+  "detail": "thread '<unnamed>' panicked at /home/linux/ieng6/students/985/xuz077/rust/tock-flux/kernel/src/allocator.rs:303:13: | ==309372== ERROR: libFuzzer: deadly signal"
+ },
+ {
+  "idx": 63,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 63,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 63,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 63,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "next_available_ipc_idx",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "next_available_ipc_idx_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 63,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 0,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 63,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "spec",
+  "seed": 1,
+  "bin": "allocate_ipc_region_spec",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 63,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 0,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 63,
+  "fn": "next_available_ipc_idx",
+  "status": "run",
+  "target": "allocate_ipc_region",
+  "arm": "plain",
+  "seed": 1,
+  "bin": "allocate_ipc_region_plain",
+  "detected": false,
+  "detail": ""
+ },
+ {
+  "idx": 63,
+  "fn": "next_available_ipc_idx",
+  "status": "both"
  }
 ]
