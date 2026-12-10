@@ -1,29 +1,8 @@
-# TickTock Spec→Fuzz — Experiment Package
+# ReFlux: Runtime Oracles from Flux Specifications
 
 **Tej Gaonkar · Xuan Zhou — CSE 291P Final Project**
 
-This package contains everything from the spec-driven fuzzing experiment on
-TickTock (the Flux-verified Tock OS fork): the spec census, the spec-derived
-and plain fuzz harnesses, the minimal spec→harness translator, the mutation
-experiments (hand-written + blind cargo-mutants sets), all raw result data,
-and the full report.
-
-**Read first**: [`docs/REPORT.md`](docs/REPORT.md) (results & findings) ·
-[`docs/census.md`](docs/census.md) (H3) · [`docs/experiment-plan.md`](docs/experiment-plan.md) (the plan we executed)
-
-## Headline results
-
-| Hypothesis | Verdict | Evidence |
-|---|---|---|
-| H1: spec harnesses ≥ plain fuzzer detection under equal budgets | **Confirmed** | hand-written set 77.8% vs 11.1%; blind cargo-mutants set 42.5% vs 12.6% (signal basis); stable across 30s/120s/300s budgets; coverage 1.4–2.0× |
-| H2: a mutant class exists that plain fuzzers cannot detect in principle | **Confirmed** | M3/M6/M8 (identical return values, no panic, ghost-state-only) — plain 0 detections at every budget; spec 100% |
-| H3: translatable fraction < 100%, bounded by ghost/higher-order refinements | **Answered, with revision** | 19 fully / 80 partial / 10 untranslatable out of 109 sigs; the hard wall is proof lemmas, while ghost params/`strg`/FluxPtr are recoverable at runtime — and "translatable ≠ detection-capable" (L2 literal specs catch zero discriminating mutants; L3 proof semantics catch all five) |
-
-Key bonus findings: the verified code's in-code Flux assertions are runtime
-no-ops (the verified binary has zero runtime protection for its proven
-contracts); the verified constructor's `app_break == kernel_break` postcondition
-is an implicit precondition nowhere in the specs (F1); non-power-of-two `align`
-exposes a real spec gap (F2).
+This repository contains all the code and report for ReFlux. Please read the setup instructions to help run the code on your machine. We tested it on both a Linux based machine and a MacOS, so setup varies based on your OS.
 
 ## Repository layout
 
@@ -49,8 +28,7 @@ fuzz/                  the fuzz crate to drop into tock-flux/
   tests/align_gap.rs   the align power-of-two spec-gap tests
   tests/math_gap.rs    math helper spec gaps (num == 0 underflow, 64-bit usize)
 kernel-patch/
-  fuzz_shim.rs         the cfg(fuzzing) shim (new file in kernel/src/)
-  README.md            exact diffs to apply to a clean tock-flux checkout
+  fuzz_shim.rs         the cfg(fuzzing) shim (new file in kernel/src/), see "Running everything" step 3
 results/               raw result JSONs + summary logs (no crash artifacts)
   README.md            what each file is
 ```
@@ -64,12 +42,11 @@ original Linux x86_64 setup. Durations are approximate and scale with
 ### 1. Install the Rust toolchain and tools (one time)
 
 ```bash
-# rustup, without a default toolchain; the tock checkout pins its own
+# rustup
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --default-toolchain none
 export PATH="$HOME/.cargo/bin:$PATH"
 
-# Fuzzing (required) and the blind mutation experiment (optional).
-# Newer releases need rustc >= 1.88, so pin these exact versions.
+# Fuzzing
 cargo +nightly-2025-03-14 install cargo-fuzz --version 0.13.1 --locked
 cargo +nightly-2025-03-14 install cargo-mutants --version 26.0.0 --locked
 ```
@@ -95,8 +72,57 @@ rustc --version                                        # installs and prints 1.8
 
 ### 3. Patch the kernel and add the fuzz crate (one time)
 
-Apply the changes described in [`kernel-patch/README.md`](kernel-patch/README.md).
-They only take effect in fuzz builds (`cfg(fuzzing)`) or relax visibility:
+The fuzz crate needs a small patch to the kernel. None of it changes kernel
+behavior in normal builds. The shim is compiled only under `#[cfg(fuzzing)]`,
+which cargo-fuzz sets automatically and which normal and `cargo flux` builds
+never set. The other edits only relax visibility, and every Flux signature is
+left untouched, so `cargo flux` still checks the same items.
+
+The patch has five parts.
+
+1. **Add the shim** [`kernel-patch/fuzz_shim.rs`](kernel-patch/fuzz_shim.rs) as
+   `kernel/src/fuzz_shim.rs`. It re-exports the `pub(crate)` allocator internals
+   through a public API (type aliases and thin wrapper functions). It also
+   provides the runtime AppBreaks invariant checker and the state `Snapshot`
+   the oracles compare against.
+2. **Mount the shim** in `kernel/src/lib.rs`, after the private module
+   declarations (the `mod config; … mod syscall_driver;` block).
+
+   ```diff
+    mod syscall_driver;
+   +
+   +// Public re-exports for the fuzz harnesses, compiled only by cargo-fuzz.
+   +#[cfg(fuzzing)]
+   +pub mod fuzz_shim;
+   ```
+3. **Relax visibility in `kernel/src/allocator.rs`** (4 lines). The shim's
+   `pub type` aliases can't name `pub(crate)` types, and the fuzz crate builds
+   `AppMemoryAllocator` directly.
+
+   ```diff
+   -pub(crate) enum AllocateAppMemoryError {
+   +pub enum AllocateAppMemoryError {
+
+   -pub(crate) struct AppBreaks {
+   +pub struct AppBreaks {
+
+   -pub(crate) struct AppMemoryAllocator<R: RegionDescriptor + Display + Copy> {
+   +pub struct AppMemoryAllocator<R: RegionDescriptor + Display + Copy> {
+
+        #[flux_rs::sig(fn (&Self) -> Option<{idx. usize[idx] | idx > 2 && idx < 8}>)]
+   -    fn next_available_ipc_idx(&self) -> Option<usize> {
+   +    pub(crate) fn next_available_ipc_idx(&self) -> Option<usize> {
+   ```
+4. **Exclude the fuzz crate** from the kernel workspace in the root `Cargo.toml`.
+
+   ```diff
+   -exclude = ["tools/"]
+   +exclude = ["tools/", "fuzz/"]
+   ```
+5. **Add the fuzz crate** by copying [`fuzz/`](fuzz/) to `<tock>/fuzz/`. It is
+   its own workspace and doesn't affect the kernel build.
+
+Parts 1 and 5 are copies.
 
 ```bash
 SPEC_FUZZ=~/CSE291y-Final-Project   # this repository
@@ -106,13 +132,7 @@ cp "$SPEC_FUZZ/kernel-patch/fuzz_shim.rs" "$TOCK/kernel/src/fuzz_shim.rs"
 cp -R "$SPEC_FUZZ/fuzz" "$TOCK/fuzz"
 ```
 
-Then edit three files by hand, exactly as the diffs in `kernel-patch/README.md` show:
-
-1. `kernel/src/lib.rs`: after `mod syscall_driver;`, add `#[cfg(fuzzing)] pub mod fuzz_shim;`.
-2. `kernel/src/allocator.rs`: change `AllocateAppMemoryError`, `AppBreaks` and
-   `AppMemoryAllocator` from `pub(crate)` to `pub`, and make
-   `next_available_ipc_idx` `pub(crate)`.
-3. `Cargo.toml` (workspace root): `exclude = ["tools/", "fuzz/"]`.
+Make parts 2 to 4 by hand, exactly as the diffs above show.
 
 Check the edits (expect four matching lines, then one each):
 
@@ -199,8 +219,9 @@ Run these from this repository, after step 4. Each driver writes JSON to `$SPEC_
 | Experiment | Command | Typical duration |
 |---|---|---|
 | False-positive control: every pair on unmodified code | `python3 tools/run_mutants.py --only original --seeds 3 --budget 30 --jobs 8` | ~5 min |
-| Hand-written mutants, spec vs plain | `python3 tools/run_mutants.py --budget 30 --seeds 5 --jobs 8` | ~40 min |
-| Oracle-level comparison (spec arm only) | `python3 tools/run_mutants.py --only M1,M2,M3,M4,M5,M6,M7,M8,M9 --arms spec --levels 1,2,3 --budget 15 --seeds 3` | ~10 min |
+| **All** 28 hand-written mutants plus the unmodified baseline, spec vs plain | `python3 tools/run_mutants.py --budget 30 --seeds 5 --jobs 8` | ~1 h |
+| **All** hand-written mutants at every oracle level (spec arm only) | `python3 tools/run_mutants.py --arms spec --levels 1,2,3 --budget 15 --seeds 3 --jobs 8` | ~40 min |
+| Oracle-level comparison, original allocator mutants only | `python3 tools/run_mutants.py --only M1,M2,M3,M4,M5,M6,M7,M8,M9 --arms spec --levels 1,2,3 --budget 15 --seeds 3` | ~10 min |
 | Hand-written mutants for the newer targets only | `python3 tools/run_mutants.py --only MNI,MIPC,MGAB,MCP,MLOG,MRB --budget 30 --seeds 5 --jobs 10` | ~15 min |
 | Blind mutation set (cargo-mutants) | `python3 tools/run_cargo_mutants.py --budget 10 --seeds 2 --jobs 8` | hours |
 | Coverage, spec vs plain | `python3 tools/coverage_compare.py --cov-budget 30` (after a fresh build, see below) | ~10 min |
@@ -209,7 +230,7 @@ Run these from this repository, after step 4. Each driver writes JSON to `$SPEC_
 
 | Option | Meaning |
 |---|---|
-| `--only` | Comma-separated name prefixes (for example `M2,MP1`) or `original` |
+| `--only` | Comma-separated mutant names or name fragments (for example `M2,MP1`), or `original` for the unmodified code only. Leave it out to run the unmodified code and all 28 mutants |
 | `--arms` | `spec`, `plain` or both |
 | `--levels` | Comma-separated `FUZZ_ORACLE_LEVEL` values |
 | `--budget` | Seconds per run |
@@ -252,12 +273,10 @@ They use a separate target directory so they don't invalidate the fuzz build.
 Neither is needed to run the experiments above.
 
 ```bash
-# Spec census: every Flux attribute in the kernel, classified
+# Spec census
 python3 tools/spec_census.py "$TOCK_FLUX_REPO" /tmp/census.csv
 
 # Spec-to-harness translator for the five allocator targets.
-# It reads census.csv from the repository root and writes
-# translate_metrics.json there, so stage the CSV first.
 cp census/census.csv census.csv
 python3 tools/translate.py "$TOCK_FLUX_REPO" /tmp/gen
 rm census.csv translate_metrics.json
