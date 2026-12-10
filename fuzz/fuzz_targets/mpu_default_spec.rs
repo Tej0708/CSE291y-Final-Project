@@ -1,8 +1,3 @@
-//! E4: spec harness for the `RegionDescriptor` impl on `MpuRegionDefault`
-//! (mpu.rs) — the trait the TickTock proofs take as a trusted boundary whose
-//! impls "must satisfy the trait's specs". Oracles are the executable subset
-//! of each trait sig; ghost projections without runtime getters (perms,
-//! region_number) are documented blind spots (finding F5).
 #![no_main]
 
 use arbitrary::Unstructured;
@@ -32,10 +27,6 @@ fuzz_target!(|data: &[u8]| {
     let d = <MpuRegionDefault as RegionDescriptor>::default(rn);
     check!(2, !RegionDescriptor::is_set(&d), "default(rn) must be unset");
 
-    // --- create_exact_region(rn, start, size, perms) ---
-    // requires rn < 8 && valid_size(start + size)
-    // ensures Some(r) => region_can_access_exactly(r, start, start+size, perms)
-    // executable subset: is_set, start, size; perms equality is ghost (blind)
     if rn < 8 && start + size <= U32MAX {
         if let Some(r) =
             <MpuRegionDefault as RegionDescriptor>::create_exact_region(rn, FluxPtrU8::from(start), size, perms)
@@ -51,10 +42,6 @@ fuzz_target!(|data: &[u8]| {
         }
     }
 
-    // --- allocate_regions(max, avail_start, avail_size, region_size, perms) ---
-    // requires max in 1..8 && valid_size(avail_start + avail_size)
-    // ensures: start(fst) >= avail_start && regions_can_access_exactly(...) —
-    // executable subset: fst set, size(fst) > 0, snd unset
     let max = 1 + (small(&mut u) % 7);
     let avail_start = interesting_or_arbitrary(&mut u) as u32 as usize;
     let avail_size = small(&mut u);

@@ -11,9 +11,6 @@ fuzz_target!(|data: &[u8]| {
     let Some(mut alloc) = gen_allocator(&mut u) else {
         return;
     };
-    // State evolution (see add_shared_readwrite_buffer_spec): register a
-    // readonly shared buffer first through the verified API to raise the
-    // watermark, mirroring the spec harness's input surface.
     let ms0 = alloc.breaks.memory_start.as_usize();
     let ab0 = alloc.breaks.app_break.as_usize();
     let pre_start = ms0 + (small(&mut u) % (ab0 - ms0));

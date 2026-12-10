@@ -1,14 +1,3 @@
-//! Spec harness for `AppMemoryAllocator::allocate_ipc_region`.
-//! Flux spec (tock-flux/kernel/src/allocator.rs:342):
-//!   fn (self: &strg Self, start: FluxPtrU8, size: usize{valid_size(start + size)}, _)
-//!       -> Result<_, _> ensures self: Self
-//! The surface spec only guarantees the invariant chain is preserved; the
-//! stronger semantics (region installed on Ok, state unchanged on Err) are
-//! discharged by the verifier and encoded as L3.
-//! Oracle:
-//!   L1: invariant chain re-check.
-//!   L2: Err => allocator state unchanged (no partial mutation).
-//!   L3: Ok => exactly the next IPC slot becomes set with start/size == inputs.
 #![no_main]
 
 use arbitrary::Unstructured;

@@ -1,19 +1,3 @@
-//! Spec harness for `RingBuffer` (`new`, `enqueue`, `push`, `dequeue`, `empty`
-//! plus the `has_elements` / `is_full` / `len` observers).
-//! Flux specs (tock-flux/kernel/src/collections/ring_buffer.rs), with
-//! full(rb) = hd == (tl + 1) % ring_len and empty(rb) = hd == tl:
-//!   new:      -> RingBuffer[ring_len, 0, 0]
-//!   enqueue:  full(old) => unchanged;  !full(old) => tl = next(tl)
-//!   push:     full(old) => hd = next(hd), tl = next(tl);  !full(old) => tl = next(tl)
-//!   dequeue:  empty(old) => unchanged;  !empty(old) => hd = next(hd)
-//!   empty:    -> [ring_len, 0, 0]
-//!   has_elements -> bool[!empty(rb)];  is_full -> bool[full(rb)];  len -> {r < ring_len}
-//! `head`/`tail` are private, so the harness evolves ghost (hd, tl) by the
-//! ensures clauses and checks the observers against it after every step.
-//! Oracle:
-//!   L2: observers agree with the ghost state; len < ring_len.
-//!   L3: exact len; return values (enqueue success, push eviction, dequeued
-//!       value) match a FIFO reference model. The spec leaves these unrefined.
 #![no_main]
 
 use arbitrary::Unstructured;

@@ -1,12 +1,3 @@
-//! E5: stateful API-sequence spec harness.
-//!
-//! Random sequences of 2-8 calls over the five verified allocator APIs, with
-//! an L1 invariant re-check plus a per-op oracle after EVERY step. Unlike the
-//! single-call harnesses there is NO manual reachability prelude (finding F1):
-//! the fuzzer must discover state evolution (raise the watermark via readonly
-//! buffers, lower app_break via update_app_memory) on its own. Detection of
-//! M3/M6/M7/M8 here therefore demonstrates that sequence harnesses remove the
-//! systematic blind spot of single-call spec translation.
 #![no_main]
 
 use arbitrary::{Arbitrary, Unstructured};

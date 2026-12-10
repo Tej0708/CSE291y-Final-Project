@@ -1,10 +1,3 @@
-//! Spec harness for `AppMemoryAllocator::next_available_ipc_idx`.
-//! Flux spec (tock-flux/kernel/src/allocator.rs:294):
-//!   fn (&Self) -> Option<{idx. usize[idx] | idx > 2 && idx < 8}>
-//! Oracle:
-//!   L2: Some(idx) => 2 < idx < 8 (literal spec refinement).
-//!   L3: the returned idx is the FIRST unset region >= FLASH_REGION_NUMBER+1 (3);
-//!       None => every region in 3..8 is set (semantics of the scan loop).
 #![no_main]
 
 use arbitrary::Unstructured;

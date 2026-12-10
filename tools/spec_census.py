@@ -1,9 +1,4 @@
 #!/usr/bin/env python3
-"""Spec census for tock-flux: extract every flux_rs::sig / invariant / refined_by
-attribute and classify its translatability into a fuzz harness (H3).
-
-Usage: python3 spec_census.py <repo-root> <out.csv>
-"""
 import csv, re, sys, os
 
 # Reason codes (see experiment-plan.md §4)

@@ -1,17 +1,4 @@
 #!/usr/bin/env python3
-"""Minimal spec→harness translator (E2).
-
-Reads the census for the allocator fuzz targets and generates harness files
-whose L1 (struct invariants) and L2 (literal ensures clauses) oracles are
-derived mechanically from the Flux spec text. L3 semantic contracts (the
-content the verifier discharged beyond the surface spec) are NOT generated —
-each site emits a `TODO(L3)` marker pointing at the handwritten harness.
-
-Translation coverage and generated-line metrics are printed at the end and
-written to translate_metrics.json.
-
-Usage: translate.py <repo-root> <out-dir>
-"""
 import csv, json, os, re, sys
 from pathlib import Path
 

@@ -1,13 +1,3 @@
-//! Spec harness for `closest_power_of_two` and `closest_power_of_two_usize`.
-//! Flux specs (tock-flux/kernel/src/utilities/math.rs:16, :32):
-//!   fn(num: u32) -> u32{r: r >= num && r/2 <= num && num <= u32::MAX / 2 + 1}
-//!       requires num <= u32::MAX / 2 + 1
-//!   fn(num: usize) -> usize{r: r >= num && r/2 <= num && (r >= 16 => r % 16 == 0)
-//!       && r <= u32::MAX / 2 + 1} requires num <= u32::MAX / 2 + 1
-//! Oracle:
-//!   L2: the literal return refinements above.
-//!   L3: r is the smallest power of two >= num. The literal spec does not
-//!       require r to be a power of two (e.g. r == num satisfies L2).
 #![no_main]
 
 use arbitrary::Unstructured;

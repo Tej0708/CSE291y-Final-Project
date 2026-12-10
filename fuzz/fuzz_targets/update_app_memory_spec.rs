@@ -1,14 +1,3 @@
-//! Spec harness for `update_app_memory` (strg-ownership spec; the TickTock
-//! paper documents a real underflow bug in this area found by verification).
-//! Flux spec: fn (self: &strg Self, new_app_break: FluxPtrU8Mut) -> Result<FluxPtrU8, Error>
-//!            ensures self: Self
-//! Oracle:
-//!   L1 invariants re-check (both outcomes) — catches the underflow class:
-//!      app_break < high_water_mark / below memory_start / above kernel_break
-//!   L2 Err => state unchanged; Ok => valid post-state
-//!   L3 Ok(old): old == old app_break, post.app_break == new_app_break,
-//!      memory_start/high_water_mark/kernel_break/memory_size unchanged,
-//!      region 0 == [memory_start, new_app_break), region 1 unset
 #![no_main]
 
 use arbitrary::Unstructured;

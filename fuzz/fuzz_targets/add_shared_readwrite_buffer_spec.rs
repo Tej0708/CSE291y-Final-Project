@@ -1,11 +1,3 @@
-//! Spec harness for `add_shared_readwrite_buffer` (strg-ownership spec).
-//! Flux spec: fn (self: &strg Self, buf_start_addr: FluxPtrU8Mut, size: usize)
-//!            -> Result<{() | valid_size(buf_start_addr + size)}, ()> ensures self: Self
-//! Oracle:
-//!   L1 invariants re-check (both outcomes)
-//!   L2 Err => state unchanged; Ok => post-state is valid (L1 covers `ensures self: Self`)
-//!   L3 Ok => high_water_mark == max(old_hwm, buf_end) and buf_end <= app_break
-//!      (in_app_ram_memory gate implies buf_end <= app_break for the Ok path)
 #![no_main]
 
 use arbitrary::Unstructured;
@@ -18,10 +10,6 @@ fuzz_target!(|data: &[u8]| {
     let Some(mut alloc) = gen_allocator(&mut u) else {
         return;
     };
-    // State evolution (implicit-precondition fix-up, cf. report F1): a fresh
-    // allocator has high_water_mark == memory_start, which makes several
-    // watermark mutants context-equivalent. Register a readonly shared buffer
-    // first through the verified API to raise the watermark.
     let ms0 = alloc.breaks.memory_start.as_usize();
     let ab0 = alloc.breaks.app_break.as_usize();
     let pre_start = ms0 + (small(&mut u) % (ab0 - ms0));

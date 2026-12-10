@@ -1,6 +1,3 @@
-//! Spec harness for `in_app_flash_memory` (fully translatable, value-only spec).
-//! Flux spec: fn (&Self[@b], start, end) -> bool[end >= start && start >= b.breaks.flash_start && end <= b.breaks.flash_start + b.breaks.flash_size]
-//! Oracle: return value == executable formula on snapshot fields. [L2]
 #![no_main]
 
 use arbitrary::Unstructured;

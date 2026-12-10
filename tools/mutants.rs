@@ -5,17 +5,6 @@ use std::io::{self, Write};
 type Patch = (&'static str, &'static str, &'static str);
 type Mutant = (&'static str, &'static str, &'static str, &'static [Patch]);
 
-// (name, category, source file key, patches)
-//
-// Name prefixes route a mutant to harnesses via TARGETS in run_mutants.py.
-// Category is the predicted outcome, checked by the run:
-//   l2         caught by the literal Flux spec checks
-//   l3         needs the exact-behavior checks
-//   h2         same return value; only internal state differs
-//   panic      crashes, so both testers catch it
-//   underflow  the TickTock paper's underflow bug class
-//   equiv      no observable behavior change (control)
-//   blind      predicted to evade every check (documents a blind spot)
 const MUTANTS: &[Mutant] = &[
     ("M1-ogte-lte", "equiv", "allocator", &[(
         "",
@@ -110,9 +99,6 @@ const MUTANTS: &[Mutant] = &[
         "R::create_exact_region(region_idx, start, size, permissions)",
         "R::create_exact_region(region_idx, start, size + 1, permissions)",
     )]),
-    // The invariant forbids IPC regions overlapping process memory via
-    // R::overlaps, which is always false for MpuRegionDefault, and the runtime
-    // checks don't test overlap.
     ("MIPC3-drop-app-overlap-check", "blind", "allocator", &[(
         "",
         "        if buf_start < memory_start.as_usize() + memory_size && memory_start.as_usize() < buf_end {\n            return Err(());\n        }\n",
@@ -129,9 +115,6 @@ const MUTANTS: &[Mutant] = &[
         "let high_water_mark = memory_start;",
         "let high_water_mark = FluxPtrU8::from(app_break);",
     )]),
-    // ---- closest_power_of_two{,_usize} ----
-    // Without the last shift the result can be a non-power of two that still
-    // satisfies the literal bounds (e.g. 2^16 + 1 -> 2^17 - 1).
     ("MCP1-drop-shift-16", "l3", "math", &[(
         "fn closest_power_of_two(mut num: u32)",
         "num |= num >> 16;",

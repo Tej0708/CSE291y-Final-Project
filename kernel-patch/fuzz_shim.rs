@@ -1,13 +1,3 @@
-// Fuzz-harness shim for spec-driven fuzzing (TickTock spec→fuzz experiment).
-//
-// Compiled only when `--cfg fuzzing` is set, which cargo-fuzz does
-// automatically for every harness build. It re-exports the pub(crate)
-// allocator internals behind a public API so the external fuzz crate can:
-//   1. construct an AppMemoryAllocator satisfying the AppBreaks invariants
-//      (via the Flux-verified constructor `allocate_app_memory`), and
-//   2. call the mutation targets directly.
-// In normal builds this module contributes nothing.
-
 #![allow(missing_docs)]
 
 // pub(crate) types cannot be `pub use`d (E0365); name them via aliases.
@@ -19,9 +9,6 @@ pub use flux_support::{FluxPtrU8, FluxPtrU8Mut, Pair, RArray};
 
 pub type TestAllocator = AppMemoryAllocator<MpuRegionDefault>;
 
-/// Returns the struct invariants of AppBreaks as executable runtime checks.
-/// (memory_start <= high_water_mark <= app_break <= kernel_break
-///  <= memory_start + memory_size <= u32::MAX; flash entirely below memory_start)
 pub fn check_app_breaks_invariants(b: &AppBreaks) -> Result<(), &'static str> {
     let ms = b.memory_start.as_usize();
     let sz = b.memory_size;
@@ -47,10 +34,6 @@ pub fn check_app_breaks_invariants(b: &AppBreaks) -> Result<(), &'static str> {
     }
 }
 
-/// Returns the struct invariants of AppMemoryAllocator<R> that are checkable
-/// at runtime for R = MpuRegionDefault (the R::overlaps conjuncts are
-/// trivially false for this impl; the executable remainder is the breaks
-/// chain). See census: GHOST-PARAM conjuncts map to these runtime checks.
 pub fn check_allocator_invariants(a: &TestAllocator) -> Result<(), &'static str> {
     check_app_breaks_invariants(&a.breaks)
 }
@@ -105,10 +88,6 @@ impl Snapshot {
     }
 }
 
-/// Generator: build an invariant-satisfying allocator from raw values using
-/// the Flux-verified constructor `allocate_app_memory`. The caller supplies
-/// values satisfying the constructor's `requires` clause; a failure here is
-/// a generator bug and panics.
 pub fn gen_allocator(
     id: usize,
     unallocated_memory_start: usize,

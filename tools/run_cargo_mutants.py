@@ -1,12 +1,4 @@
 #!/usr/bin/env python3
-"""E1: blind mutation experiment driven by cargo-mutants-generated mutants.
-
-Enumerates all cargo-mutants for allocator.rs (unified-diff JSON), applies
-each with `patch`, rebuilds, and runs the relevant harness arms. Detection =
-nonzero libFuzzer exit. Unviable (compile-fail) mutants are recorded.
-
-Usage: run_cargo_mutants.py [--budget 10] [--seeds 2] [--jobs 10] [--limit N]
-"""
 import argparse, json, os, re, subprocess, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -58,11 +50,6 @@ FN_TARGETS = {
 
 
 def fn_of(diff):
-    """Extract the mutated function name from the cargo-mutants diff title.
-    Titles look like:
-      '+++ replace AppMemoryAllocator<R>::flash_start -> FluxPtrU8 with ...'
-      '+++ replace && with || in AppMemoryAllocator<R>::in_app_ram_memory'
-    The first `::name` in the title is the function in both shapes."""
     title = diff.splitlines()[1] if len(diff.splitlines()) > 1 else diff
     m = re.search(r"::(\w+)", title)
     return m.group(1) if m else "?"

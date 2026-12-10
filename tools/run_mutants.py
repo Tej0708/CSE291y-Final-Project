@@ -1,19 +1,4 @@
 #!/usr/bin/env python3
-"""H1/H2 mutation experiment runner (v3).
-
-Applies mutants to tock-flux kernel sources, rebuilds the fuzz targets
-(build-then-run per mutant: binaries are only valid until the next source
-change), and runs harness arms with fixed seeds/time budgets.
-
-Supports:
-  - per-file patches (allocator.rs / mpu.rs) with "@anchor" scoped replaces
-  - oracle-level ablation via FUZZ_ORACLE_LEVEL (--levels)
-  - arm selection (--arms spec,plain)
-
-Usage: python3 run_mutants.py [--budget 30] [--seeds 5] [--jobs 10]
-                              [--only M2,M3|original] [--arms spec]
-                              [--levels 1,2,3]
-"""
 import argparse, json, os, subprocess, tempfile, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path

@@ -1,17 +1,3 @@
-//! Spec harness for `AppMemoryAllocator::get_app_breaks` (static break builder).
-//! get_app_breaks has no direct wrapper, but it runs inside the verified
-//! constructor `allocate_app_memory`, so we exercise it by validating the
-//! AppBreaks it produces against the known constructor inputs. The ensures
-//! clause (tock-flux/kernel/src/allocator.rs:454) pins:
-//!   (memory_start + memory_size) - kernel_break == initial_kernel_memory_size,
-//!   flash_start/flash_size passthrough; plus the code sets
-//!   high_water_mark == memory_start and app_break == kernel_break
-//!   (zero initial grant space — the implicit precondition from report F1).
-//! Oracle:
-//!   L1: invariant chain re-check.
-//!   L2: flash_start / flash_size equal the constructor inputs.
-//!   L3: high_water_mark == memory_start; app_break == kernel_break;
-//!       (memory_start + memory_size) - kernel_break == initial_kernel_memory_size.
 #![no_main]
 
 use arbitrary::Unstructured;

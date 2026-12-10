@@ -1,20 +1,3 @@
-//! Shared helpers for the TickTock spec-derived fuzz harnesses.
-//!
-//! Every harness follows the generated-harness shape (see experiment-plan.md §5.3):
-//!   1. DECODE  — build inputs satisfying the target's Flux `requires` and the
-//!      AppBreaks/AppMemoryAllocator invariants (the generator comes from the
-//!      *verified* constructor `allocate_app_memory`);
-//!   2. SNAPSHOT — capture observable pre-state;
-//!   3. CALL    — invoke the target;
-//!   4. ENSURES — check the Flux `ensures` clause against the snapshot;
-//!   5. INVARIANTS — re-check the struct invariant chain.
-//!
-//! Oracle levels (runtime-selected via FUZZ_ORACLE_LEVEL):
-//!   L1: struct invariants only
-//!   L2: L1 + spec ensures clauses (incl. "None => state unchanged")
-//!   L3: L2 + semantic contracts implied by the code the verifier discharged
-//!       (alignment, exact break movement, dropped-write detection)
-
 #![allow(dead_code)]
 
 use arbitrary::{Arbitrary, Unstructured};
@@ -49,16 +32,6 @@ pub fn small(u: &mut Unstructured<'_>) -> usize {
     u32::arbitrary(u).unwrap_or(0) as usize
 }
 
-/// Decode allocator-construction parameters satisfying the `requires` clause
-/// of `allocate_app_memory`:
-///   valid_size(mem_start + mem_size) && flash_start + flash_size < mem_start
-/// plus the runtime check `unallocated_start + unallocated_size <= u32::MAX`,
-/// and the success constraints of get_ram_regions/get_app_breaks so that the
-/// verified constructor yields an Ok allocator most of the time:
-///   1 <= ideal <= unallocated_size, 1 <= kernel_size <= unallocated_size - ideal
-///
-/// Returns None when the input cannot encode a valid allocator (harness skip,
-/// same behavior the plain baseline exhibits).
 pub fn decode_allocator_params(
     u: &mut Unstructured<'_>,
 ) -> Option<(usize, usize, usize, usize, usize, usize, usize, usize)> {

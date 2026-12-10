@@ -1,14 +1,3 @@
-//! Phase 7: the `align` power-of-two gap in `allocate_in_grant_region_internal`.
-//!
-//! The code comment says "The alignment must be a power of two" but neither
-//! the Rust signature nor the Flux spec constrains `align`. This test shows:
-//!   1. For non-power-of-two `align`, the *Flux spec* (L2 oracle) still holds —
-//!      the verification is consistent; the gap is spec underspecification.
-//!   2. The *documented intent* (result aligned to `align`) is violated for
-//!      non-power-of-two `align` (sweep over sizes 1..=64), and holds for
-//!      power-of-two `align`.
-//! ⇒ Either the signature should be tightened to `align: usize{is_pow2}` or
-//!   the spec should include the alignment ensures.
 #![cfg(fuzzing)]
 
 use kernel::fuzz_shim::{self, Snapshot, TestAllocator};

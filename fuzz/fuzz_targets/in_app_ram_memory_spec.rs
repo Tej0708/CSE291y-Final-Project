@@ -1,6 +1,3 @@
-//! Spec harness for `in_app_ram_memory` (fully translatable, value-only spec).
-//! Flux spec: fn (&Self[@b], start, end) -> bool[end >= start && start >= b.breaks.memory_start && end <= b.breaks.app_break]
-//! Oracle: return value == executable formula on snapshot fields. [L2]
 #![no_main]
 
 use arbitrary::Unstructured;

@@ -1,16 +1,3 @@
-"""Shared environment config for the spec-fuzz experiment tools.
-
-Centralizes the paths that were originally hardcoded to the ieng6 host so the
-tools run on any machine (Linux x86_64, macOS arm64, ...). Override via env vars:
-
-  TOCK_FLUX_REPO     path to the patched tock-flux checkout (contains kernel/ + fuzz/)
-  SPEC_FUZZ_RESULTS  directory for result JSONs
-  CARGO_TARGET_DIR   cargo target dir (default /tmp/fuzz-target; keep on LOCAL disk)
-
-The host target triple is detected from the pinned toolchain, so the built
-binaries are located under <CARGO_TARGET_DIR>/<host-triple>/release regardless
-of platform.
-"""
 import os
 import subprocess
 from pathlib import Path
@@ -51,9 +38,6 @@ def make_env():
         "PATH": f"{Path.home()}/.cargo/bin:{os.environ.get('PATH', '')}",
         "CARGO_TARGET_DIR": CARGO_TARGET_DIR,
     }
-    # The original ieng6 host's system `ar` segfaulted (SIGBUS), so it needed the
-    # toolchain's llvm-ar; prefer it where present, else fall back to system ar
-    # (e.g. macOS, where the system ar works fine).
     if (TOOLCHAIN_BIN / "llvm-ar").exists():
         env["AR"] = str(TOOLCHAIN_BIN / "llvm-ar")
     return env

@@ -1,13 +1,4 @@
 #!/usr/bin/env python3
-"""E3: coverage comparison spec vs plain per target, plus 300s budget tier.
-
-Phase A (coverage): run each target pair for --cov-budget seconds, parse the
-last `cov:` value from libFuzzer status output.
-Phase B (budget tier): rerun selected handwritten mutants at 300s via
-run_mutants.py (invoked separately).
-
-Usage: coverage_compare.py [--cov-budget 30]
-"""
 import argparse, json, re, subprocess, time
 from pathlib import Path
 
